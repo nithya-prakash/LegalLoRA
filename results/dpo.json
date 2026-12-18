@@ -1,0 +1,79 @@
+{
+  "model": "work/dpo-4bit",
+  "adapter": null,
+  "fewshot": 0,
+  "n_sentences": 500,
+  "json_valid_rate": 0.972,
+  "micro": {
+    "precision": 0.7287319422150883,
+    "recall": 0.7264,
+    "f1": 0.7275641025641026
+  },
+  "per_type": {
+    "PER": {
+      "precision": 0.8947368421052632,
+      "recall": 0.7555555555555555,
+      "f1": 0.8192771084337349,
+      "support": 45
+    },
+    "ORG": {
+      "precision": 0.625,
+      "recall": 0.631578947368421,
+      "f1": 0.6282722513089005,
+      "support": 95
+    },
+    "LOC": {
+      "precision": 0.6111111111111112,
+      "recall": 0.55,
+      "f1": 0.5789473684210527,
+      "support": 40
+    },
+    "NRM": {
+      "precision": 0.7459677419354839,
+      "recall": 0.9158415841584159,
+      "f1": 0.8222222222222222,
+      "support": 202
+    },
+    "REG": {
+      "precision": 0.8333333333333334,
+      "recall": 0.36585365853658536,
+      "f1": 0.5084745762711864,
+      "support": 41
+    },
+    "RS": {
+      "precision": 0.795774647887324,
+      "recall": 0.6890243902439024,
+      "f1": 0.7385620915032679,
+      "support": 164
+    },
+    "LIT": {
+      "precision": 0.5555555555555556,
+      "recall": 0.6578947368421053,
+      "f1": 0.6024096385542169,
+      "support": 38
+    }
+  },
+  "mean_latency_s": 2.67193966934389,
+  "invalid_examples": [
+    {
+      "sentence": "Bezüglich der Vergütungsansprüche für die Zeit vom 1. Juni 2010 bis zum 31. Mai 2012 hat das Landesarbeitsgericht zutreffend entschieden , dass die Klägerin keinen Anspruch auf Vergütung nach Entgeltgruppe 14 Stufe 4 DVO.EKD hat .",
+      "raw": "[{\"text\": \"Entgeltgruppe 14 Stufe 4 DVO.EKD\", \"type\": \"DVO.EKD\", \"type\": \"DVO.EKD\"}]"
+    },
+    {
+      "sentence": "den angefochtenen Beschluss der Markenstelle für Klasse 44 des Deutschen Patent- und Markenamts vom 30. Januar 2015 aufzuheben und die Marke 30 2010 003 649 zu löschen .",
+      "raw": "[{\"text\": \"Markenstelle für Klasse 44 des Deutschen Patent- und Markenamts\", \"type\": \"ORG\"}, {\"text\": \"Markenstelle für Klasse 44 des Deutschen Patent- und Markenamts\", \"type\": \"ORG\"}, {\"text\": \"Markenstelle für Klasse 44 des Deutschen Patent- und Markenamts\", \"type\": \"ORG\"}, {\"text\": \"Markenstelle "
+    },
+    {
+      "sentence": "Die nach Auffassung des Beschwerdeführers divergierenden Rechtsätze müssen einander präzise gegenübergestellt werden ( stRspr , vgl. BVerwG , Beschlüsse vom 17. Dezember 2010 - 8 B 38.10 - ZOV 2011 , 45 und vom 17. Februar 2015 - 1 B 3.15 - juris Rn. 7 ) .",
+      "raw": "[{\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", "
+    },
+    {
+      "sentence": "§ 16 Abs. 2 TVöD-AT ( Bund ) aF sah die Berücksichtigung einschlägiger Berufserfahrung aus vorangegangenen Arbeitsverhältnissen mit anderen Arbeitgebern als dem Bund bei einer Einstellung in eine der Entgeltgruppen 9 bis 15 TVöD nicht vor .",
+      "raw": "[{\"text\": \"§ 16 Abs. 2 TVöD-AT\", \"type\": \"REG\"}, {\"text\": \"Bund\", \"type\": \"REG\"}, {\"text\": \"§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§§"
+    },
+    {
+      "sentence": "Er legte zur Begründung mehrere erstinstanzliche Urteile sowie einen Bericht des Immigration and Refugee Board of Canada ( Januar 2016 ) zum Einfluss der Taliban vor .",
+      "raw": "[{\"text\": \"Urteile des Immigration and Refugee Board of Canada\", \"type\": \"ORG\"}, {\"text\": \"Tulala\", \"type\": \"Tulala\"}]"
+    }
+  ]
+}

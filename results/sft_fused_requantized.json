@@ -1,0 +1,79 @@
+{
+  "model": "work/sft-4bit",
+  "adapter": null,
+  "fewshot": 0,
+  "n_sentences": 500,
+  "json_valid_rate": 0.964,
+  "micro": {
+    "precision": 0.7397034596375618,
+    "recall": 0.7184,
+    "f1": 0.7288961038961039
+  },
+  "per_type": {
+    "PER": {
+      "precision": 0.8461538461538461,
+      "recall": 0.7333333333333333,
+      "f1": 0.7857142857142856,
+      "support": 45
+    },
+    "ORG": {
+      "precision": 0.6746987951807228,
+      "recall": 0.5894736842105263,
+      "f1": 0.6292134831460674,
+      "support": 95
+    },
+    "LOC": {
+      "precision": 0.696969696969697,
+      "recall": 0.575,
+      "f1": 0.6301369863013698,
+      "support": 40
+    },
+    "NRM": {
+      "precision": 0.7479674796747967,
+      "recall": 0.9108910891089109,
+      "f1": 0.8214285714285714,
+      "support": 202
+    },
+    "REG": {
+      "precision": 0.8333333333333334,
+      "recall": 0.36585365853658536,
+      "f1": 0.5084745762711864,
+      "support": 41
+    },
+    "RS": {
+      "precision": 0.795774647887324,
+      "recall": 0.6890243902439024,
+      "f1": 0.7385620915032679,
+      "support": 164
+    },
+    "LIT": {
+      "precision": 0.5434782608695652,
+      "recall": 0.6578947368421053,
+      "f1": 0.5952380952380952,
+      "support": 38
+    }
+  },
+  "mean_latency_s": 2.899031649988232,
+  "invalid_examples": [
+    {
+      "sentence": "Das Bundesverwaltungsgericht hatte vor dem Jahr 1998 die langjährige und weit verbreitete Praxis des Bundes beanstandet , Beamten auf der Grundlage von § 17 BBesG Aufwandsentschädigungen zu gewähren , durch die die physischen und psychischen Belastungen und Erschwernisse ihrer Dienstleistung abgegolten werden sollten ( BVerwG , Urteile vom 8. Juli 1994 - 2 C 3.93 - BVerwGE 96 , 224 < 225 f. > und vom 2. März 1995 - 2 C 17.94 - Buchholz 240 § 17 BBesG Nr. 7 S. 9 ) .",
+      "raw": "[{\"text\": \"Bundesverwaltungsgericht\", \"type\": \"ORG\"}, {\"text\": \"§ 17 BBesG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG , Aufwandsentschädsigungen\", \"type\": \"NRM\"}, {\"text\": \"Bundes\", \"type\": \"ORG\"}, {\"text\": \"§ 17 BBesG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG , Aufwandsentschädsigungen\", \"type\": \"NRM\"}, {\"text\": "
+    },
+    {
+      "sentence": "Bezüglich der Vergütungsansprüche für die Zeit vom 1. Juni 2010 bis zum 31. Mai 2012 hat das Landesarbeitsgericht zutreffend entschieden , dass die Klägerin keinen Anspruch auf Vergütung nach Entgeltgruppe 14 Stufe 4 DVO.EKD hat .",
+      "raw": "[{\"text\": \"Entgeltgruppe 14 Stufe 4 DVO.EKD\", \"type\": \"DVO.EKD\", \"type\": \"DVO.EKD\"}]"
+    },
+    {
+      "sentence": "Nach der Rechtsprechung des Bundesverwaltungsgerichts ( BVerwG , Urteil vom 8. September 2011 - 10 C 14.10 - BVerwGE 140 , 319 Rn. 28 - zur Feststellung einer extremen Gefahrenlage ) haben sich allerdings die Berufungsgerichte nach § 108 VwGO ( erkennbar ) mit abweichenden Tatsachen- und Lagebeurteilungen anderer Oberverwaltungsgerichte / Verwaltungsgerichtshöfe auseinanderzusetzen .",
+      "raw": "[{\"text\": \"§ 108 VwGO\", \"type\": \"NRM\"}, {\"text\": \"Bundesverwaltungsgerichts\", \"type\": \"ORG\"}, {\"text\": \"BVerwG , Urteil vom 8. September 2011 - 10 C 14.10 - BVerwGE 140 , 319 Rn. 28 - zur Feststellung einer extremen Gefahrenlage\", \"type\": \"RS\"}, {\"text\": \"§ 108 VwGO\", \"type\": \"NRM\"}, {\"text\": \"Beruf"
+    },
+    {
+      "sentence": "den angefochtenen Beschluss der Markenstelle für Klasse 44 des Deutschen Patent- und Markenamts vom 30. Januar 2015 aufzuheben und die Marke 30 2010 003 649 zu löschen .",
+      "raw": "[{\"text\": \"Markenstelle für Klasse 44 des Deutschen Patent- und Markenamts\", \"type\": \"ORG\"}, {\"text\": \"Markenstelle für Klasse 44 des Deutschen Patent- und Markenamts\", \"type\": \"ORG\"}, {\"text\": \"Markenstelle für Klasse 44 des Deutschen Patent- und Markenamts\", \"type\": \"ORG\"}, {\"text\": \"Markenstelle "
+    },
+    {
+      "sentence": "Die nach Auffassung des Beschwerdeführers divergierenden Rechtsätze müssen einander präzise gegenübergestellt werden ( stRspr , vgl. BVerwG , Beschlüsse vom 17. Dezember 2010 - 8 B 38.10 - ZOV 2011 , 45 und vom 17. Februar 2015 - 1 B 3.15 - juris Rn. 7 ) .",
+      "raw": "[{\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", "
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # LegalLoRA
 
-LoRA fine-tuning of a 3B open model to extract German legal named entities as strict JSON, trained and evaluated entirely on an Apple M4 laptop (16 GB) with MLX. Compared honestly against the same base model with zero-shot and 5-shot prompting.
+LoRA fine-tuning of a 3B open model to extract German legal named entities as strict JSON, trained and evaluated entirely on an Apple M4 laptop (16 GB) with MLX. Compared honestly against the same base model with zero-shot and 5-shot prompting. A second stage tries DPO with Hugging Face TRL on the model's own mistakes; it did not help (see [Second stage: DPO](#second-stage-dpo-with-trl)).
 
 > Research/portfolio project. Not legal advice, not a production system.
 
@@ -56,6 +56,8 @@ Held-out test set: 500 sentences (625 gold entities). Base model: `mlx-community
 | 5-shot prompt | 0.374 | 0.421 | 0.336 | 99.2% | 8.5 s |
 | LoRA, step 250 of 750 | 0.694 | 0.687 | 0.701 | 97.8% | 3.0 s |
 | **LoRA, resumed to step 750** | **0.721** | 0.733 | 0.709 | 96.8% | 3.1 s |
+| LoRA resumed, fused and re-quantized | 0.729 | 0.740 | 0.718 | 96.4% | 2.9 s |
+| + DPO with TRL | 0.728 | 0.729 | 0.726 | 97.2% | 2.7 s |
 
 Per-type F1 (support in the test set):
 
@@ -71,7 +73,7 @@ Per-type F1 (support in the test set):
 
 The resumed adapter gains on ORG, LOC and REG and loses on LIT and NRM. With 38 LIT entities in the test set, the LIT drop could be partly noise.
 
-Raw numbers: `results/*.json` (`tuned_step250*.json` and `tuned_resumed_step750*.json`; the `_dedup` files exclude test sentences that also appear in train). Latency is mean wall-clock per sentence on the M4 and includes the long prompt for the 5-shot run.
+Raw numbers: `results/*.json` (`tuned_step250*.json` and `tuned_resumed_step750*.json`; the `_dedup` files exclude test sentences that also appear in train; `sft_fused_requantized.json` and `dpo.json` are the DPO comparison). Latency is mean wall-clock per sentence on the M4 and includes the long prompt for the 5-shot run.
 
 ## Method
 
@@ -79,6 +81,19 @@ Raw numbers: `results/*.json` (`tuned_step250*.json` and `tuned_resumed_step750*
 - **Training:** LoRA (rank 8, scale 20, 16 layers, 6.65M trainable parameters = 0.22%) with `mlx-lm`, learning rate 1e-4, batch 4, max sequence length 768, loss on the JSON answer only. Config: `configs/lora_qwen3b.yaml`.
 - **Baselines:** same base model, same system prompt. The 5-shot baseline prepends the first 5 training sentences that contain entities (deterministic).
 - **Decoding:** greedy (temperature 0), at most 400 new tokens.
+
+## Second stage: DPO with TRL
+
+The fine-tuned model still gets 232 of 1,000 training sentences wrong, so I tried to teach it directly from its own mistakes with Direct Preference Optimization.
+
+- **Pairs:** `scripts/make_pairs.py` runs the resumed adapter greedily on 1,000 shuffled training sentences. Wherever its entities differ from the gold ones (or the JSON is invalid), the gold answer becomes `chosen` and the model's answer `rejected`. That gave 232 pairs, 30 of them with invalid JSON on the rejected side. Only training sentences are used.
+- **From MLX to PyTorch:** TRL trains PyTorch models, so the MLX adapter is fused into a dequantized copy of the 4-bit base (`mlx_lm fuse --dequantize`), giving a plain bf16 Hugging Face checkpoint.
+- **Training:** `scripts/train_dpo.py` trains a new LoRA (rank 8, alpha 16, all attention and MLP projections) with TRL's `DPOTrainer` on the Mac's GPU (MPS): beta 0.1, learning rate 5e-5 with cosine decay and 10% warmup, batch 1 with 8 gradient-accumulation steps, one epoch (29 optimizer steps), sequences up to 512 tokens. The reference model is the same network with the new LoRA switched off, so the 3B weights are loaded only once. It took about 45 minutes.
+- **Back to MLX:** the merged model is quantized to 4 bits again (`mlx_lm convert -q`) and scored with the same `evaluate.py`. The fine-tuned model went through the same fuse, dequantize and re-quantize path, so both rows are compared like for like.
+
+During training the loss fell from 0.693 to 0.659, and on the last five steps the model preferred the gold answer in 73% of pairs, but the reward margin stayed small (0.07).
+
+**Result: no gain.** F1 is 0.728 against 0.729. Precision fell by a point, recall rose by a point, and valid JSON went from 96.4% to 97.2% (4 more of 500 sentences). Per type, PER went from 0.79 to 0.82 and LOC fell from 0.63 to 0.58; the other types moved by less than 0.01. On 500 sentences none of these differences is meaningful. The LoRA adapter stays the main model.
 
 ## Reproduce
 
@@ -103,6 +118,20 @@ The resumed adapter was produced by running the remaining 500 steps from the ste
 
 It took about 2 hours 10 minutes. `evaluate.py --out` is relative to the repo root (`--out results/x.json`).
 
+The DPO stage (from the repo root; needs about 15 GB of disk for the model copies in `work/`):
+
+```bash
+.venv/bin/pip install -r requirements-dpo.txt
+.venv/bin/python -m mlx_lm fuse --model mlx-community/Qwen2.5-3B-Instruct-4bit \
+  --adapter-path adapters_resume --save-path work/sft-fused --dequantize
+.venv/bin/python scripts/make_pairs.py --adapter adapters_resume --n 1000
+.venv/bin/python scripts/train_dpo.py
+.venv/bin/python -m mlx_lm convert --hf-path work/sft-fused --mlx-path work/sft-4bit -q
+.venv/bin/python -m mlx_lm convert --hf-path work/dpo-merged --mlx-path work/dpo-4bit -q
+.venv/bin/python scripts/evaluate.py --model work/sft-4bit --out results/sft_fused_requantized.json
+.venv/bin/python scripts/evaluate.py --model work/dpo-4bit --out results/dpo.json
+```
+
 ## Limitations
 
 - **Resumed, not continuous, training.** The first run was stopped at step 250 of a planned 750. The remaining 500 steps were run later as a second run that loads the step-250 adapter, with a different data-shuffle seed (14) and a freshly initialised optimizer (Adam state was not saved). So some training sentences were seen twice and some not at all; this is not a clean single epoch. Final validation loss was 0.044, but it was 0.031 at step 375 of the second run, so the last checkpoint is not necessarily the best one. The training logs are not committed.
@@ -112,6 +141,8 @@ It took about 2 hours 10 minutes. `evaluate.py --out` is relative to the repo ro
 - **Invalid outputs.** 2.2% of step-250 outputs and 3.2% of resumed-adapter outputs were not valid JSON. For step 250 these were repetition loops that hit the 400-token cap; I did not break down the resumed ones.
 - **Weak classes.** ORG, LOC and REG are the least frequent in training and score lowest.
 - **Domain.** Court decisions only. Not tested on contracts or other legal text.
+- **DPO: one run, one setting.** One epoch over 232 pairs with settings chosen without tuning. More pairs (several sampled answers per sentence), more epochs or a different beta might help; I did not try them. Pair generation used greedy decoding, so each sentence gives at most one rejected answer.
+- **Re-quantization.** Fusing and re-quantizing changed the fine-tuned model's F1 from 0.721 to 0.729 on its own, which is about as large as any difference in this table.
 - Only one base model and one prompt were tried; no hyperparameter search was run.
 
 ## Data licence and citation
