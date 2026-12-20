@@ -10,12 +10,14 @@ Usage (from the repo root):
         --adapter-path adapters_resume --save-path work/sft-fused --dequantize
     python scripts/make_pairs.py --adapter adapters_resume --n 1000
     python scripts/train_dpo.py                                   # -> work/dpo-merged
+    python scripts/train_dpo.py --report-to wandb                 # also log to W&B
     python -m mlx_lm convert --hf-path work/dpo-merged --mlx-path work/dpo-4bit -q
     python scripts/evaluate.py --model work/dpo-4bit --out results/dpo.json
 """
 
 import argparse
 import json
+import os
 from pathlib import Path
 
 import torch
@@ -40,6 +42,13 @@ def main():
     ap.add_argument("--seed", type=int, default=42)
     ap.add_argument("--limit", type=int, default=None, help="use only the first N pairs")
     ap.add_argument("--max-steps", type=int, default=-1, help="smoke test: train N steps, save nothing")
+    ap.add_argument(
+        "--report-to",
+        choices=["none", "wandb"],
+        default="none",
+        help="wandb: log loss, rewards and settings to Weights & Biases (pip install wandb; wandb login)",
+    )
+    ap.add_argument("--run-name", default=None, help="the run's name in W&B (default: beta and lr)")
     args = ap.parse_args()
 
     pairs = [json.loads(l) for l in (ROOT / args.pairs).open(encoding="utf-8")][: args.limit]
@@ -53,6 +62,8 @@ def main():
             for p in pairs
         ]
     )
+    if args.report_to == "wandb":
+        os.environ.setdefault("WANDB_PROJECT", "LegalLoRA")
     tokenizer = AutoTokenizer.from_pretrained(ROOT / args.base)
     model = AutoModelForCausalLM.from_pretrained(ROOT / args.base, dtype=torch.bfloat16)
     config = DPOConfig(
@@ -71,7 +82,8 @@ def main():
         bf16=True,
         logging_steps=1,
         save_strategy="no",
-        report_to="none",
+        report_to=args.report_to,
+        run_name=args.run_name or f"dpo-beta{args.beta}-lr{args.lr:g}",
         seed=args.seed,
     )
     lora = LoraConfig(
