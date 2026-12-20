@@ -91,7 +91,7 @@ The fine-tuned model still gets 232 of 1,000 training sentences wrong, so I trie
 - **Training:** `scripts/train_dpo.py` trains a new LoRA (rank 8, alpha 16, all attention and MLP projections) with TRL's `DPOTrainer` on the Mac's GPU (MPS): beta 0.1, learning rate 5e-5 with cosine decay and 10% warmup, batch 1 with 8 gradient-accumulation steps, one epoch (29 optimizer steps), sequences up to 512 tokens. The reference model is the same network with the new LoRA switched off, so the 3B weights are loaded only once. It took about 45 minutes.
 - **Back to MLX:** the merged model is quantized to 4 bits again (`mlx_lm convert -q`) and scored with the same `evaluate.py`. The fine-tuned model went through the same fuse, dequantize and re-quantize path, so both rows are compared like for like.
 
-During training the loss fell from 0.693 to 0.659, and on the last five steps the model preferred the gold answer in 73% of pairs, but the reward margin stayed small (0.07).
+During training the loss fell from 0.693 to 0.659, and on the last five steps the model preferred the gold answer in 73% of pairs, but the reward margin stayed small (0.07). The loss, rewards, reward margin and all settings of the run are logged on Weights & Biases: [DPO run on W&B](https://forge.coreweave.com/wandb/nithyaprakash1209-brandenburgische-technische-universit/LegalLoRA/runs/3atxpwq4). A second run with the same seed gave the same curves and the same scores (F1 0.728, 97.2% valid JSON).
 
 **Result: no gain.** F1 is 0.728 against 0.729. Precision fell by a point, recall rose by a point, and valid JSON went from 96.4% to 97.2% (4 more of 500 sentences). Per type, PER went from 0.79 to 0.82 and LOC fell from 0.63 to 0.58; the other types moved by less than 0.01. On 500 sentences none of these differences is meaningful. The LoRA adapter stays the main model.
 
@@ -125,7 +125,7 @@ The DPO stage (from the repo root; needs about 15 GB of disk for the model copie
 .venv/bin/python -m mlx_lm fuse --model mlx-community/Qwen2.5-3B-Instruct-4bit \
   --adapter-path adapters_resume --save-path work/sft-fused --dequantize
 .venv/bin/python scripts/make_pairs.py --adapter adapters_resume --n 1000
-.venv/bin/python scripts/train_dpo.py
+.venv/bin/python scripts/train_dpo.py   # add --report-to wandb to log to W&B (pip install wandb, wandb login)
 .venv/bin/python -m mlx_lm convert --hf-path work/sft-fused --mlx-path work/sft-4bit -q
 .venv/bin/python -m mlx_lm convert --hf-path work/dpo-merged --mlx-path work/dpo-4bit -q
 .venv/bin/python scripts/evaluate.py --model work/sft-4bit --out results/sft_fused_requantized.json
