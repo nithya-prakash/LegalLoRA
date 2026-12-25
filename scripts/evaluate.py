@@ -6,16 +6,19 @@ on text AND type, multiset), per-type F1, mean latency per sentence.
 Usage:
     python scripts/evaluate.py --model mlx-community/Qwen2.5-3B-Instruct-4bit --out results/base.json
     python scripts/evaluate.py --model ... --adapter adapters --out results/tuned.json
+    python scripts/evaluate.py --server http://127.0.0.1:8080 --out results/gguf_q4km.json
+
+With --server the model runs in llama.cpp (`llama-server --jinja`, any OpenAI-compatible
+chat server): the same messages are sent with greedy decoding, and the server applies the
+model's chat template. Scoring is identical.
 """
 
 import argparse
 import json
 import time
+import urllib.request
 from collections import Counter
 from pathlib import Path
-
-from mlx_lm import generate, load
-from mlx_lm.sample_utils import make_sampler
 
 from common import COARSE, entity_key, messages, parse_prediction
 
@@ -30,7 +33,8 @@ def f1(tp, fp, fn):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", required=True)
+    ap.add_argument("--model", help="MLX model (path or Hugging Face id)")
+    ap.add_argument("--server", help="base URL of an OpenAI-compatible server instead of MLX")
     ap.add_argument("--adapter", default=None)
     ap.add_argument("--out", required=True)
     ap.add_argument("--limit", type=int, default=None)
@@ -40,8 +44,25 @@ def main():
                     help="drop test sentences that also appear in the training set")
     args = ap.parse_args()
 
-    model, tok = load(args.model, adapter_path=args.adapter)
-    sampler = make_sampler(temp=0.0)
+    if bool(args.model) == bool(args.server):
+        ap.error("give exactly one of --model and --server")
+    if args.server:
+        def complete(msgs):
+            body = {"messages": msgs, "max_tokens": 400, "temperature": 0.0, "top_k": 1, "seed": 0}
+            req = urllib.request.Request(args.server.rstrip("/") + "/v1/chat/completions",
+                                         json.dumps(body).encode(), {"Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=300) as r:
+                return json.loads(r.read())["choices"][0]["message"]["content"] or ""
+    else:
+        from mlx_lm import generate, load
+        from mlx_lm.sample_utils import make_sampler
+
+        model, tok = load(args.model, adapter_path=args.adapter)
+        sampler = make_sampler(temp=0.0)
+
+        def complete(msgs):
+            prompt = tok.apply_chat_template(msgs, add_generation_prompt=True)
+            return generate(model, tok, prompt=prompt, max_tokens=400, sampler=sampler)
     rows = []
     for l in (ROOT / "data" / "test.jsonl").open(encoding="utf-8"):
         m = json.loads(l)["messages"]
@@ -70,9 +91,8 @@ def main():
     for i, row in enumerate(rows):
         msgs = messages(row["sentence"])
         msgs = msgs[:1] + shots + msgs[1:]
-        prompt = tok.apply_chat_template(msgs, add_generation_prompt=True)
         t0 = time.perf_counter()
-        raw = generate(model, tok, prompt=prompt, max_tokens=400, sampler=sampler)
+        raw = complete(msgs)
         latencies.append(time.perf_counter() - t0)
         pred = parse_prediction(raw)
         gold = Counter(entity_key(e) for e in row["entities"])
@@ -94,7 +114,7 @@ def main():
     per_type = {t: dict(zip(("precision", "recall", "f1"), f1(tp[t], fp[t], fn[t])),
                         support=tp[t] + fn[t]) for t in COARSE}
     result = {
-        "model": args.model, "adapter": args.adapter, "fewshot": args.fewshot, "n_sentences": len(rows),
+        "model": args.model or args.server, "adapter": args.adapter, "fewshot": args.fewshot, "n_sentences": len(rows),
         "json_valid_rate": valid / len(rows),
         "micro": {"precision": P, "recall": R, "f1": F},
         "per_type": per_type,
