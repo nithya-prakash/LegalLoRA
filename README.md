@@ -58,6 +58,7 @@ Held-out test set: 500 sentences (625 gold entities). Base model: `mlx-community
 | **LoRA, resumed to step 750** | **0.721** | 0.733 | 0.709 | 96.8% | 3.1 s |
 | LoRA resumed, fused and re-quantized | 0.729 | 0.740 | 0.718 | 96.4% | 2.9 s |
 | + DPO with TRL | 0.728 | 0.729 | 0.726 | 97.2% | 2.7 s |
+| LoRA resumed, fused, GGUF Q4_K_M in llama.cpp | 0.725 | 0.735 | 0.715 | 97.2% | [see below](#running-it-in-llamacpp-gguf) |
 
 Per-type F1 (support in the test set):
 
@@ -73,7 +74,7 @@ Per-type F1 (support in the test set):
 
 The resumed adapter gains on ORG, LOC and REG and loses on LIT and NRM. With 38 LIT entities in the test set, the LIT drop could be partly noise.
 
-Raw numbers: `results/*.json` (`tuned_step250*.json` and `tuned_resumed_step750*.json`; the `_dedup` files exclude test sentences that also appear in train; `sft_fused_requantized.json` and `dpo.json` are the DPO comparison). Latency is mean wall-clock per sentence on the M4 and includes the long prompt for the 5-shot run.
+Raw numbers: `results/*.json` (`tuned_step250*.json` and `tuned_resumed_step750*.json`; the `_dedup` files exclude test sentences that also appear in train; `sft_fused_requantized.json` and `dpo.json` are the DPO comparison; `gguf_q4km.json` is the llama.cpp run). Latency is mean wall-clock per sentence on the M4 and includes the long prompt for the 5-shot run.
 
 ## Method
 
@@ -94,6 +95,15 @@ The fine-tuned model still gets 232 of 1,000 training sentences wrong, so I trie
 During training the loss fell from 0.693 to 0.659, and on the last five steps the model preferred the gold answer in 73% of pairs, but the reward margin stayed small (0.07). The loss, rewards, reward margin and all settings of the run are logged on Weights & Biases: [DPO run on W&B](https://forge.coreweave.com/wandb/nithyaprakash1209-brandenburgische-technische-universit/LegalLoRA/runs/3atxpwq4). A second run with the same seed gave the same curves and the same scores (F1 0.728, 97.2% valid JSON).
 
 **Result: no gain.** F1 is 0.728 against 0.729. Precision fell by a point, recall rose by a point, and valid JSON went from 96.4% to 97.2% (4 more of 500 sentences). Per type, PER went from 0.79 to 0.82 and LOC fell from 0.63 to 0.58; the other types moved by less than 0.01. On 500 sentences none of these differences is meaningful. The LoRA adapter stays the main model.
+
+## Running it in llama.cpp (GGUF)
+
+The fine-tuned model also runs outside MLX, as one GGUF file in llama.cpp:
+
+- **Conversion:** the resumed adapter is fused into a dequantized copy of the base (the same command as the DPO stage), llama.cpp's `convert_hf_to_gguf.py` writes a 16-bit GGUF (5.7 GiB), and `llama-quantize` makes it Q4_K_M (1.8 GiB, 4.99 bits per weight). The chat template travels inside the file. llama.cpp build 13368 (commit 7b923e6).
+- **Scoring:** `evaluate.py --server` sends the same messages to `llama-server --jinja` with greedy decoding; parsing and exact-match scoring are the same code as for MLX.
+- **Result on all 500 test sentences:** F1 0.725, against 0.729 for the fused and re-quantized MLX model, with valid JSON 97.2% against 96.4%. Per type, PER went from 0.79 to 0.83, ORG from 0.63 to 0.69 and LOC from 0.63 to 0.57. On 500 sentences none of these differences is meaningful.
+- **Speed:** on the same first 50 test sentences, run one after the other on the M4's GPU, llama.cpp took 4.2 s per sentence and MLX's 4-bit fused model 3.6 s (100 sentences: 4.3 s against 3.7 s). Both runs were on battery with Low Power Mode on, so they are slower than the table's other rows. On this Mac MLX is about 15–20% faster; what the GGUF adds is portability, since llama.cpp also runs on Linux, Windows and CPUs, where MLX does not.
 
 ## Reproduce
 
@@ -132,6 +142,18 @@ The DPO stage (from the repo root; needs about 15 GB of disk for the model copie
 .venv/bin/python scripts/evaluate.py --model work/dpo-4bit --out results/dpo.json
 ```
 
+llama.cpp (needs `brew install llama.cpp` and, for the converter, the DPO requirements):
+
+```bash
+.venv/bin/python -m mlx_lm fuse --model mlx-community/Qwen2.5-3B-Instruct-4bit \
+  --adapter-path adapters_resume --save-path work/sft-fused --dequantize
+git clone https://github.com/ggml-org/llama.cpp work/llama.cpp && git -C work/llama.cpp checkout 7b923e60a
+.venv/bin/python work/llama.cpp/convert_hf_to_gguf.py work/sft-fused --outtype f16 --outfile work/legal-ner-f16.gguf
+llama-quantize work/legal-ner-f16.gguf work/legal-ner-Q4_K_M.gguf Q4_K_M
+llama-server -m work/legal-ner-Q4_K_M.gguf --jinja -c 4096 -np 1 -ngl 99 --host 127.0.0.1 --port 8081 &
+.venv/bin/python scripts/evaluate.py --server http://127.0.0.1:8081 --out results/gguf_q4km.json
+```
+
 ## Limitations
 
 - **Resumed, not continuous, training.** The first run was stopped at step 250 of a planned 750. The remaining 500 steps were run later as a second run that loads the step-250 adapter, with a different data-shuffle seed (14) and a freshly initialised optimizer (Adam state was not saved). So some training sentences were seen twice and some not at all; this is not a clean single epoch. Final validation loss was 0.044, but it was 0.031 at step 375 of the second run, so the last checkpoint is not necessarily the best one. The training logs are not committed.
@@ -143,6 +165,7 @@ The DPO stage (from the repo root; needs about 15 GB of disk for the model copie
 - **Domain.** Court decisions only. Not tested on contracts or other legal text.
 - **DPO: one run, one setting.** One epoch over 232 pairs with settings chosen without tuning. More pairs (several sampled answers per sentence), more epochs or a different beta might help; I did not try them. Pair generation used greedy decoding, so each sentence gives at most one rejected answer.
 - **Re-quantization.** Fusing and re-quantizing changed the fine-tuned model's F1 from 0.721 to 0.729 on its own, which is about as large as any difference in this table.
+- **GGUF tested on one machine.** The GGUF ran only on this Mac's GPU (Metal), and the 500-sentence run's own latency is not used because other jobs ran at the same time. The GGUF file is not published.
 - Only one base model and one prompt were tried; no hyperparameter search was run.
 
 ## Data licence and citation

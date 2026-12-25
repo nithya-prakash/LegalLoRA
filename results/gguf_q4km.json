@@ -1,0 +1,80 @@
+{
+  "model": "work/legal-ner-Q4_K_M.gguf via llama-server (llama.cpp build 13368)",
+  "adapter": null,
+  "fewshot": 0,
+  "n_sentences": 500,
+  "json_valid_rate": 0.972,
+  "micro": {
+    "precision": 0.7351973684210527,
+    "recall": 0.7152,
+    "f1": 0.7250608272506083
+  },
+  "per_type": {
+    "PER": {
+      "precision": 0.8409090909090909,
+      "recall": 0.8222222222222222,
+      "f1": 0.8314606741573033,
+      "support": 45
+    },
+    "ORG": {
+      "precision": 0.7662337662337663,
+      "recall": 0.6210526315789474,
+      "f1": 0.686046511627907,
+      "support": 95
+    },
+    "LOC": {
+      "precision": 0.5454545454545454,
+      "recall": 0.6,
+      "f1": 0.5714285714285713,
+      "support": 40
+    },
+    "NRM": {
+      "precision": 0.7448559670781894,
+      "recall": 0.8960396039603961,
+      "f1": 0.8134831460674159,
+      "support": 202
+    },
+    "REG": {
+      "precision": 0.75,
+      "recall": 0.36585365853658536,
+      "f1": 0.4918032786885247,
+      "support": 41
+    },
+    "RS": {
+      "precision": 0.803030303030303,
+      "recall": 0.6463414634146342,
+      "f1": 0.7162162162162163,
+      "support": 164
+    },
+    "LIT": {
+      "precision": 0.5208333333333334,
+      "recall": 0.6578947368421053,
+      "f1": 0.5813953488372092,
+      "support": 38
+    }
+  },
+  "mean_latency_s": 2.646943035656135,
+  "invalid_examples": [
+    {
+      "sentence": "Das Bundesverwaltungsgericht hatte vor dem Jahr 1998 die langjährige und weit verbreitete Praxis des Bundes beanstandet , Beamten auf der Grundlage von § 17 BBesG Aufwandsentschädigungen zu gewähren , durch die die physischen und psychischen Belastungen und Erschwernisse ihrer Dienstleistung abgegolten werden sollten ( BVerwG , Urteile vom 8. Juli 1994 - 2 C 3.93 - BVerwGE 96 , 224 < 225 f. > und vom 2. März 1995 - 2 C 17.94 - Buchholz 240 § 17 BBesG Nr. 7 S. 9 ) .",
+      "raw": "[{\"text\": \"§ 17 BBesG\", \"type\": \"NRM\"}, {\"text\": \"Bundesverwaltungsgericht\", \"type\": \"ORG\"}, {\"text\": \"§ 17 BBesG\", \"type\": \"NRM\"}, {\"text\": \"Bundes\", \"type\": \"NRM\"}, {\"text\": \"§ 17 BBesG\", \"type\": \"NRM\"}, {\"text\": \"Bundes\", \"type\": \"NRM\"}, {\"text\": \"§ 17 BBesG\", \"type\": \"NRM\"}, {\"text\": \"Bundes\", \""
+    },
+    {
+      "sentence": "Bezüglich der Vergütungsansprüche für die Zeit vom 1. Juni 2010 bis zum 31. Mai 2012 hat das Landesarbeitsgericht zutreffend entschieden , dass die Klägerin keinen Anspruch auf Vergütung nach Entgeltgruppe 14 Stufe 4 DVO.EKD hat .",
+      "raw": "[{\"text\": \"Entgeltgruppe 14 Stufe 4 DVO.EKD\", \"type\": \"DVO\", \"type\": \"DVO\"}]"
+    },
+    {
+      "sentence": "Nach der Rechtsprechung des Bundesverwaltungsgerichts ( BVerwG , Urteil vom 8. September 2011 - 10 C 14.10 - BVerwGE 140 , 319 Rn. 28 - zur Feststellung einer extremen Gefahrenlage ) haben sich allerdings die Berufungsgerichte nach § 108 VwGO ( erkennbar ) mit abweichenden Tatsachen- und Lagebeurteilungen anderer Oberverwaltungsgerichte / Verwaltungsgerichtshöfe auseinanderzusetzen .",
+      "raw": "[{\"text\": \"§ 108 VwGO\", \"type\": \"NRM\"}, {\"text\": \"§ 108 VwGO\", \"type\": \"NRM\"}, {\"text\": \"§ 108 VwGO\", \"type\": \"NRM\"}, {\"text\": \"§ 108 VwGO\", \"type\": \"NRM\"}, {\"text\": \"§ 108 VwGO\", \"type\": \"NRM\"}, {\"text\": \"§ 108 VwGO\", \"type\": \"NRM\"}, {\"text\": \"§ 108 VwGO\", \"type\": \"NRM\"}, {\"text\": \"§ 108 VwGO\", \"ty"
+    },
+    {
+      "sentence": "Das auf den Prinzipien der Rechtssicherheit und des Vertrauensschutzes beruhende grundsätzliche Verbot rückwirkender belastender Gesetze schützt das Vertrauen in die Verlässlichkeit und Berechenbarkeit der unter der Geltung des Grundgesetzes geschaffenen Rechtsordnung und der auf ihrer Grundlage erworbenen Rechte ( 1 ) .",
+      "raw": "[{\"text\": \"Grin\",\", \"type\": \"PER\"}, {\"text\": \"Grin\", \"type\": \"PER\"}]"
+    },
+    {
+      "sentence": "Etwas anderes gilt nur , wenn - was hier nicht der Fall ist - für eine truppendienstliche Maßnahme eine bestimmte Art der Bekanntgabe durch eine spezielle gesetzliche Regelung oder durch eine Verwaltungsvorschrift vorgeschrieben ist oder in ständiger Verwaltungspraxis durchgeführt wird ; dann beginnt die Frist für die Einlegung des Rechtsbehelfs erst mit dieser förmlichen Bekanntgabe zu laufen ( stRspr , vgl. BVerwG , Beschluss vom 16. Juli 2013 - 1 WB 43.12 - Buchholz 450.1 § 17 WBO Nr. 87 Rn. 30 ) .",
+      "raw": "[{\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", \"type\": \"NRM\"}, {\"text\": \"BVerwG\", "
+    }
+  ],
+  "latency_note": "mean_latency_s is not comparable: other jobs ran during this run and part of it was in Low Power Mode; the README has the timed comparison"
+}
