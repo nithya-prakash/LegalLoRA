@@ -1,0 +1,89 @@
+{
+  "model": "deepset/gbert-base",
+  "seed": 14,
+  "device": "mps",
+  "n_sentences": 500,
+  "hyperparameters": {
+    "epochs": 4,
+    "lr": 5e-05,
+    "batch": 16,
+    "accum": 2,
+    "max_len": 512
+  },
+  "best_epoch": 4,
+  "history": [
+    {
+      "epoch": 1,
+      "valid_f1": 0.8138424821002387,
+      "loss_last_batch": 0.029755042865872383
+    },
+    {
+      "epoch": 2,
+      "valid_f1": 0.8863920099875154,
+      "loss_last_batch": 0.001426796312443912
+    },
+    {
+      "epoch": 3,
+      "valid_f1": 0.906801007556675,
+      "loss_last_batch": 0.002916398923844099
+    },
+    {
+      "epoch": 4,
+      "valid_f1": 0.9072681704260651,
+      "loss_last_batch": 0.0033688920084387064
+    }
+  ],
+  "train_minutes": 10.205329805566665,
+  "train_sentences_truncated": 0,
+  "micro": {
+    "precision": 0.8787878787878788,
+    "recall": 0.928,
+    "f1": 0.9027237354085603
+  },
+  "per_type": {
+    "PER": {
+      "precision": 0.9361702127659575,
+      "recall": 0.9777777777777777,
+      "f1": 0.9565217391304347,
+      "support": 45
+    },
+    "ORG": {
+      "precision": 0.8155339805825242,
+      "recall": 0.8842105263157894,
+      "f1": 0.8484848484848484,
+      "support": 95
+    },
+    "LOC": {
+      "precision": 0.9285714285714286,
+      "recall": 0.975,
+      "f1": 0.951219512195122,
+      "support": 40
+    },
+    "NRM": {
+      "precision": 0.937799043062201,
+      "recall": 0.9702970297029703,
+      "f1": 0.953771289537713,
+      "support": 202
+    },
+    "REG": {
+      "precision": 0.7380952380952381,
+      "recall": 0.7560975609756098,
+      "f1": 0.746987951807229,
+      "support": 41
+    },
+    "RS": {
+      "precision": 0.848314606741573,
+      "recall": 0.9207317073170732,
+      "f1": 0.8830409356725146,
+      "support": 164
+    },
+    "LIT": {
+      "precision": 0.8974358974358975,
+      "recall": 0.9210526315789473,
+      "f1": 0.9090909090909091,
+      "support": 38
+    }
+  },
+  "mean_latency_s": 0.014393105499999365,
+  "json_valid_rate": null
+}
