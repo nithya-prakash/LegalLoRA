@@ -1,0 +1,500 @@
+{"i": 0, "valid": true, "gold": [{"text": "BFH-Urteil vom 15. April 2015 VIII R 49/12 , juris , Rz 19", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 1, "valid": true, "gold": [{"text": "Bundesverwaltungsgericht", "type": "ORG"}, {"text": "§ 17 BBesG", "type": "NRM"}, {"text": "BVerwG , Urteile vom 8. Juli 1994 - 2 C 3.93 - BVerwGE 96 , 224 < 225 f. >", "type": "RS"}, {"text": "vom 2. März 1995 - 2 C 17.94 - Buchholz 240 § 17 BBesG Nr. 7 S. 9", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 2, "valid": true, "gold": [{"text": "BSG", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 3, "valid": true, "gold": [{"text": "§§ 133 , 157 BGB", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 4, "valid": true, "gold": [{"text": "§ 154 Abs. 2 VwGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 5, "valid": true, "gold": [{"text": "Arbeitsgericht Zwickau", "type": "ORG"}, {"text": "22. April 2015 ( - 9 Ca 146/15 - )", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 6, "valid": true, "gold": [{"text": "BVerwG , Beschlüsse vom 1. April 2014 - 1 B 1.14 - AuAS 2014 , 110", "type": "RS"}, {"text": "vom 10. August 2016 - 1 B 82.16 - juris Rn. 3", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 7, "valid": true, "gold": [{"text": "§ 160 Abs 2 Nr 3 SGG", "type": "NRM"}], "pred": [{"text": "SGG", "type": "REG"}, {"text": "LSG", "type": "REG"}], "raw": "[{\"text\": \"SGG\", \"type\": \"REG\"}, {\"text\": \"LSG\", \"type\": \"REG\"}]"}
+{"i": 8, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 9, "valid": true, "gold": [{"text": "§ 9 TzBfG", "type": "NRM"}, {"text": "§ 275 Abs. 1 und Abs. 4 , § 280 Abs. 1 und Abs. 3 , § 283 Satz 1 BGB", "type": "NRM"}], "pred": [{"text": "TzBfG", "type": "RS"}, {"text": "BGB", "type": "RS"}], "raw": "[\n    {\n        \"text\": \"TzBfG\",\n        \"type\": \"RS\"\n    },\n    {\n        \"text\": \"BGB\",\n        \"type\": \"RS\"\n    }\n]"}
+{"i": 10, "valid": true, "gold": [{"text": "Hans-Böckler-Straße", "type": "LOC"}, {"text": "Nordstraße", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 11, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 12, "valid": true, "gold": [{"text": "DVO.EKD", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 13, "valid": true, "gold": [{"text": "Bundesgerichtshof", "type": "ORG"}, {"text": "§ 249 Abs. 2 Satz 1 BGB", "type": "NRM"}, {"text": "BGH , Urteil vom 19. Juli 2016 - VI ZR 491/15 - , juris , Rn. 19", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 14, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 15, "valid": true, "gold": [{"text": "K.", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 16, "valid": true, "gold": [{"text": "BSG", "type": "ORG"}, {"text": "§ 31 SGB V", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 17, "valid": true, "gold": [{"text": "Europäische Sozialcharta", "type": "NRM"}, {"text": "Internationale Arbeitsorganisation", "type": "ORG"}, {"text": "Europäischen Union", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 18, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 19, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 20, "valid": true, "gold": [{"text": "Bundesverwaltungsgerichts", "type": "ORG"}, {"text": "BVerwG , Urteil vom 8. September 2011 - 10 C 14.10 - BVerwGE 140 , 319 Rn. 28 -", "type": "RS"}, {"text": "§ 108 VwGO", "type": "NRM"}], "pred": [{"text": "BVerwG", "type": "ORG"}, {"text": "BVerwGE", "type": "ORG"}, {"text": "VwGO", "type": "ORG"}, {"text": "Verwaltungsgerichtshöfe", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"BVerwG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BVerwGE\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"VwGO\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Verwaltungsgerichtshöfe\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 21, "valid": true, "gold": [{"text": "Verfahren 2 BvR 290/10", "type": "RS"}, {"text": "§ 10 Abs. 1 Nr. 2 Buchstabe a in Verbindung mit Abs. 3 EStG", "type": "NRM"}, {"text": "Art. 3 Abs. 1 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 22, "valid": true, "gold": [{"text": "§ 17 BV 97 unter A II 2 der Gründe", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 23, "valid": true, "gold": [{"text": "§ 8 Abs. 2 Nr. 1 MarkenG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 24, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 25, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 26, "valid": true, "gold": [{"text": "Urteile vom 27. März 1908 - IV 205/08 , RGSt 41 , 201 , 205", "type": "RS"}, {"text": "vom 30. Dezember 1910 - V 797/10 , RGSt 44 , 196 , 197 f.", "type": "RS"}, {"text": "LK / Zieschang , StGB , 12. Aufl. , § 271 Rn. 35", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 27, "valid": true, "gold": [{"text": "§ 30a Abs. 2 Nr. 1 BtMG", "type": "NRM"}, {"text": "§ 27 StGB", "type": "NRM"}, {"text": "BGH , Beschluss vom 7. August 2014 - 3 StR 17/14 , NStZ 2015 , 347 f.", "type": "RS"}, {"text": "MüKoStGB / Öğlakcioğlu , aaO Rn. 57", "type": "LIT"}, {"text": "Körner / Patzak / Volkmer , BtMG , 8. Aufl. , § 30a Rn. 41", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 28, "valid": true, "gold": [{"text": "Gerichtshof der Europäischen Union", "type": "ORG"}], "pred": [{"text": "Dem Gerichtshof", "type": "ORG"}, {"text": "Europäischen Union", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Dem Gerichtshof\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Europäischen Union\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 29, "valid": true, "gold": [{"text": "Art. 33 Abs. 2 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 30, "valid": true, "gold": [{"text": "§ 5 Abs. 1 Satz 1 TV IKK-BR", "type": "REG"}, {"text": "§ 2 Abs. 5 BetrAVG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 31, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 32, "valid": true, "gold": [{"text": "§§ 15 und 11 TV-Ärzte Hessen", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 33, "valid": true, "gold": [{"text": "Kronisch , DVBl 2016 , S. 490 < 493 >", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 34, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 35, "valid": true, "gold": [{"text": "§ 8 Abs. 2 Nr. 1 MarkenG", "type": "NRM"}, {"text": "BGH , GRUR 2014 , 565 , Rn. 14 – smartbook", "type": "RS"}, {"text": "BGH , GRUR 2014 , 872 , Rn. 14 – Gute Laune Drops", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 36, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 37, "valid": true, "gold": [{"text": "Limmer", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 38, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 39, "valid": true, "gold": [{"text": "Freistaat Sachsen", "type": "LOC"}, {"text": "Beruflichen Schulzentrum F", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 40, "valid": true, "gold": [{"text": "APS / Backhaus 5. Aufl. TzBfG § 14 Rn. 298a", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 41, "valid": true, "gold": [{"text": "§ 160a Abs 5 SGG", "type": "NRM"}], "pred": [{"text": "der Senat", "type": "ORG"}, {"text": "LSG", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"der Senat\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"LSG\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 42, "valid": true, "gold": [{"text": "Baumbach / Hopt , HGB , 38. Aufl. , § 253 Rz 7", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 43, "valid": true, "gold": [{"text": "Landessozialgerichts Baden-Württemberg", "type": "ORG"}], "pred": [{"text": "Landessozialgerichts Baden-Württemberg", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Landessozialgerichts Baden-Württemberg\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 44, "valid": true, "gold": [{"text": "§ 47 Abs. 1 Nr. 2 VwGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 45, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 46, "valid": true, "gold": [{"text": "BFH", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 47, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 48, "valid": true, "gold": [{"text": "§ 2 Abs. 1 Nr. 3 ArbGG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 49, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 50, "valid": true, "gold": [{"text": "LTDrucks 2/5977 , S. 1", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 51, "valid": true, "gold": [{"text": "§ 28 Abs. 1 Satz 2 SHBesG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 52, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 53, "valid": true, "gold": [{"text": "8. Senat des Bundesarbeitsgerichts", "type": "ORG"}, {"text": "Bundesverfassungsgericht", "type": "ORG"}], "pred": [{"text": "Bundesarbeitsgericht", "type": "ORG"}, {"text": "Bundesverfassungsgericht", "type": "ORG"}], "raw": "[{\"text\": \"Bundesarbeitsgericht\", \"type\": \"ORG\"}, {\"text\": \"Bundesverfassungsgericht\", \"type\": \"ORG\"}]"}
+{"i": 54, "valid": true, "gold": [{"text": "Leitherer in Meyer-Ladewig / Keller / Leitherer / Schmidt , SGG , 11. Aufl 2017 , Vor § 143 RdNr 4a", "type": "LIT"}], "pred": [{"text": "Leitherer", "type": "REG"}, {"text": "Meyer-Ladewig", "type": "ORG"}, {"text": "Keller", "type": "ORG"}, {"text": "Leitherer", "type": "ORG"}, {"text": "Schmidt", "type": "ORG"}], "raw": "[{\"text\": \"Leitherer\", \"type\": \"REG\"}, {\"text\": \"Meyer-Ladewig\", \"type\": \"ORG\"}, {\"text\": \"Keller\", \"type\": \"ORG\"}, {\"text\": \"Leitherer\", \"type\": \"ORG\"}, {\"text\": \"Schmidt\", \"type\": \"ORG\"}]"}
+{"i": 55, "valid": true, "gold": [{"text": "BVerfGE 96 , 27 < 39 f. > ; 110 , 77 < 85 f. >", "type": "RS"}, {"text": "Bundesverfassungsgerichts", "type": "ORG"}, {"text": "BVerfGE 104 , 220 < 235 >", "type": "RS"}, {"text": "BVerfGK 6 , 303 < 309 >", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 56, "valid": false, "gold": [{"text": "Richtlinie 2003 / 6 / EG des Europäischen Parlaments und des Rates vom 28. Januar 2003 über Insider-Geschäfte und Marktmanipulation ( ABl. L 96 vom 12. April 2003 , S. 16 )", "type": "NRM"}], "pred": [], "raw": "[\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"EU\",\n "}
+{"i": 57, "valid": true, "gold": [{"text": "DRV", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 58, "valid": true, "gold": [{"text": "Sost-Scheible", "type": "PER"}], "pred": [{"text": "Sost-Scheible", "type": "NRM"}], "raw": "[{\"text\": \"Sost-Scheible\", \"type\": \"NRM\"}]"}
+{"i": 59, "valid": true, "gold": [{"text": "§ 105 SGG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 60, "valid": true, "gold": [{"text": "BPatG GRUR 2008 , 518 , 521 - Karl May", "type": "RS"}, {"text": "GRUR 2014 , 79 , 80 ff. - Mark Twain", "type": "RS"}, {"text": "Beschluss vom 1. Juni 2017 , 25 W ( pat ) 4/17 - einstein concept / Einstein", "type": "RS"}], "pred": [{"text": "Einstein", "type": "REG"}, {"text": "Einstein concept", "type": "ORG"}, {"text": "einstein concept", "type": "ORG"}, {"text": "Mark Twain", "type": "NRM"}, {"text": "Karl May", "type": "NRM"}], "raw": "[{\"text\": \"Einstein\", \"type\": \"REG\"}, {\"text\": \"Einstein concept\", \"type\": \"ORG\"}, {\"text\": \"einstein concept\", \"type\": \"ORG\"}, {\"text\": \"Mark Twain\", \"type\": \"NRM\"}, {\"text\": \"Karl May\", \"type\": \"NRM\"}]"}
+{"i": 61, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 62, "valid": true, "gold": [{"text": "§ 160 Abs 2 Nr 3 Halbs 1 SGG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 63, "valid": true, "gold": [{"text": "M. Trümner", "type": "PER"}], "pred": [{"text": "Trümner", "type": "NRM"}], "raw": "[{\"text\": \"Trümner\", \"type\": \"NRM\"}]"}
+{"i": 64, "valid": true, "gold": [{"text": "§ 7 Satz 2 Nr. 2 GewStG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 65, "valid": true, "gold": [{"text": "§ 242 BGB", "type": "NRM"}], "pred": [{"text": "Beklagte", "type": "NRM"}, {"text": "BGB", "type": "REG"}], "raw": "[{\"text\": \"Beklagte\", \"type\": \"NRM\"}, {\"text\": \"BGB\", \"type\": \"REG\"}]"}
+{"i": 66, "valid": true, "gold": [{"text": "BVerfGE 133 , 163 < 167 Rn. 10 >", "type": "RS"}, {"text": "BVerfG , Beschluss der 1. Kammer des Ersten Senats vom 27. Oktober 2017 - 1 BvR 160/15 - , juris , Rn. 2", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 67, "valid": true, "gold": [{"text": "Deutschen Patent- und Markenamt", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 68, "valid": true, "gold": [{"text": "§ 5 Abs. 1 TV IKK-BR", "type": "REG"}, {"text": "§ 12 TV IKK-BR", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 69, "valid": true, "gold": [{"text": "Grundgesetzes", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 70, "valid": true, "gold": [{"text": "Art. 76 und Art. 79 Abs. 3 der VO Nr. 1408/71", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 71, "valid": true, "gold": [{"text": "Art. 103 Abs. 1 GG", "type": "NRM"}, {"text": "§ 96 Abs. 2 FGO", "type": "NRM"}], "pred": [{"text": "FG", "type": "ORG"}, {"text": "GG", "type": "REG"}, {"text": "FGO", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"FG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"GG\",\n        \"type\": \"REG\"\n    },\n    {\n        \"text\": \"FGO\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 72, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 73, "valid": true, "gold": [{"text": "§ 47 Abs. 1 Nr. 2 VwGO", "type": "NRM"}, {"text": "§ 4 des Brandenburgischen Verwaltungsgerichtsgesetzes", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 74, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 75, "valid": true, "gold": [{"text": "Schäfer", "type": "PER"}], "pred": [{"text": "Schäfer", "type": "NRM"}], "raw": "[{\"text\": \"Schäfer\", \"type\": \"NRM\"}]"}
+{"i": 76, "valid": true, "gold": [{"text": "Schulte , Patentgesetz , § 80 Rdn. 112", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 77, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 78, "valid": true, "gold": [{"text": "§ 19 EStG", "type": "NRM"}, {"text": "§ 21 EStG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 79, "valid": true, "gold": [{"text": "§ 72 AO", "type": "NRM"}, {"text": "§ 72 FGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 80, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 81, "valid": true, "gold": [{"text": "BVerfGE 8 , 274 < 302 f. > ; 11 , 203 < 218 >", "type": "RS"}, {"text": "BVerfG , Beschluss der 3. Kammer des Zweiten Senats vom 19. Dezember 1991 - 2 BvR 836/85 - , juris , Rn. 39 und 42 f.", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 82, "valid": true, "gold": [{"text": "T.", "type": "PER"}, {"text": "BSG SozR 4 - 2500 § 87b Nr 2 RdNr 30", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 83, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 84, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 85, "valid": true, "gold": [{"text": "BSG SozR 4 - 1500 § 160 Nr 18 RdNr 6", "type": "RS"}, {"text": "BSG vom 14. 10. 2008 - B 13 R 407/08 B - juris RdNr 17 f", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 86, "valid": true, "gold": [{"text": "BGH GRUR 1997 , 120ff. – elektrisches Speicherheizgerät", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 87, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 88, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 89, "valid": true, "gold": [{"text": "BVerfGE 79 , 365 < 369 >", "type": "RS"}, {"text": "BVerfG , Beschluss der 1. Kammer des Zweiten Senats vom 13. Dezember 2016 - 2 BvR 617/16 - , juris , Rn. 10", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 90, "valid": true, "gold": [{"text": "§ 353 Abs. 2 StPO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 91, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 92, "valid": true, "gold": [{"text": "BVerwG , Beschluss vom 16. Juli 2013 - 1 WB 43.12 - Buchholz 450.1 § 17 WBO Nr. 87 Rn. 30", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 93, "valid": true, "gold": [{"text": "D.", "type": "LOC"}], "pred": [{"text": "D.", "type": "LOC"}], "raw": "[{\"text\": \"D.\", \"type\": \"LOC\"}]"}
+{"i": 94, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 95, "valid": true, "gold": [{"text": "Urteil des Niedersächsischen Finanzgerichts vom 29. Juni 2017 11 K 88/16", "type": "RS"}], "pred": [{"text": "Niedersächsischen Finanzgerichts", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Niedersächsischen Finanzgerichts\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 96, "valid": true, "gold": [{"text": "§ 136 Abs 1 Nr 6 SGG", "type": "NRM"}, {"text": "BSG Beschluss vom 14. 2. 2006 - B 9a SB 22/05 B - Juris RdNr 12", "type": "RS"}, {"text": "BSG Beschluss vom 3. 5. 1984 - 11 BA 188/83 = SozR 1500 § 136 Nr 8 S 8", "type": "RS"}, {"text": "BSG Urteil vom 7. 12. 1965 - 10 RV 405/65 = SozR Nr 9 zu § 136 SGG", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 97, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 98, "valid": true, "gold": [{"text": "HzV-Vertrag", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 99, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 100, "valid": true, "gold": [{"text": "Bundesagentur für Arbeit", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 101, "valid": true, "gold": [{"text": "B", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 102, "valid": true, "gold": [{"text": "§ 558d Abs 2 BGB", "type": "NRM"}, {"text": "§ 22c Abs 2 SGB II", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 103, "valid": true, "gold": [{"text": "Beschlussempfehlung und Bericht des Ausschusses für Gesundheit < 14. Ausschuss > zu dem Entwurf der Bundesregierung eines 3. AMGuaÄndG , BT-Drucks 17/13770 S 22", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 104, "valid": true, "gold": [{"text": "BSG", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 105, "valid": true, "gold": [{"text": "§ 2 Abs. 5a BetrAVG aF", "type": "NRM"}, {"text": "§ 2 Abs. 1 BetrAVG aF", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 106, "valid": true, "gold": [{"text": "§ 325 Abs 1 ZPO", "type": "NRM"}, {"text": "§ 202 S 1 SGG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 107, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 108, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 109, "valid": true, "gold": [{"text": "§§ 85 und 89 BewG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 110, "valid": true, "gold": [{"text": "Art. 51 GRCh", "type": "NRM"}, {"text": "Charta", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 111, "valid": true, "gold": [{"text": "Markenabteilung 3.4 des Deutschen Patent- und Markenamts", "type": "ORG"}], "pred": [{"text": "Deutschen Patent- und Markenamt", "type": "ORG"}, {"text": "Deutschen Patent- und Markenamt", "type": "ORG"}], "raw": "[{\"text\": \"Deutschen Patent- und Markenamt\", \"type\": \"ORG\"}, {\"text\": \"Deutschen Patent- und Markenamt\", \"type\": \"ORG\"}]"}
+{"i": 112, "valid": true, "gold": [{"text": "§ 4 Abs. 3 EStG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 113, "valid": true, "gold": [{"text": "BVerfGE 65 , 325 < 353 > ; 120 , 1 < 25 > ; 125 , 141 < 164 >", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 114, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 115, "valid": true, "gold": [{"text": "§ 123 Abs 1 Nr 1 SGB VII", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 116, "valid": true, "gold": [{"text": "Markenstelle für Klasse 44 des Deutschen Patent- und Markenamts", "type": "ORG"}], "pred": [{"text": "Deutsche Patent- und Markenamt", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Deutsche Patent- und Markenamt\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 117, "valid": true, "gold": [{"text": "SG Mainz", "type": "ORG"}], "pred": [{"text": "SG Mainz", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"SG Mainz\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 118, "valid": true, "gold": [{"text": "Europäischen Menschenrechtskonvention", "type": "NRM"}, {"text": "EGMR , Enerji Yapi-Yol Sen c. Turquie , Urteil vom 21. April 2009 , Nr. 68959/01 , § 32", "type": "RS"}], "pred": [{"text": "EGMR", "type": "RS"}, {"text": "Turquie", "type": "LOC"}, {"text": "Yapi-Yol Sen", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"EGMR\",\n        \"type\": \"RS\"\n    },\n    {\n        \"text\": \"Turquie\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Yapi-Yol Sen\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 119, "valid": true, "gold": [{"text": "BAG 20. April 2016 - 10 AZR 111/15 - Rn. 14 , BAGE 155 , 44", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 120, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 121, "valid": true, "gold": [{"text": "Spanien", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 122, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 123, "valid": true, "gold": [{"text": "Amtsgerichts …", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 124, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 125, "valid": true, "gold": [{"text": "§ 84 Abs. 1 SGB IX aF", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 126, "valid": true, "gold": [{"text": "R.", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 127, "valid": true, "gold": [{"text": "Urteile des Bundesfinanzhofs - BFH - vom 9. August 1989 X R 20/86 , BFHE 158 , 316 , BStBl II 1990 , 128", "type": "RS"}, {"text": "vom 11. November 1987 I R 7/84 , BFHE 152 , 84 , BStBl II 1988 , 424", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 128, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 129, "valid": true, "gold": [{"text": "§ 2 Abs 1a SGB V", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 130, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 131, "valid": true, "gold": [{"text": "Landessozialgerichts Niedersachsen-Bremen", "type": "ORG"}, {"text": "K.", "type": "PER"}, {"text": "H.", "type": "LOC"}], "pred": [{"text": "Landessozialgerichts Niedersachsen-Bremen", "type": "ORG"}, {"text": "Prozesskostenhilfe", "type": "NRM"}], "raw": "[\n    {\n        \"text\": \"Landessozialgerichts Niedersachsen-Bremen\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Prozesskostenhilfe\",\n        \"type\": \"NRM\"\n    }\n]"}
+{"i": 132, "valid": true, "gold": [{"text": "§ 38 Abs. 1 WDO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 133, "valid": true, "gold": [{"text": "§ 105 SGG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 134, "valid": true, "gold": [{"text": "Hilbrandt , NJOZ 2018 , 401 , 407", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 135, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 136, "valid": true, "gold": [{"text": "BVerwG , Beschlüsse vom 17. Dezember 2010 - 8 B 38.10 - ZOV 2011 , 45", "type": "RS"}, {"text": "vom 17. Februar 2015 - 1 B 3.15 - juris Rn. 7", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 137, "valid": true, "gold": [{"text": "§ 4d BDSG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 138, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 139, "valid": true, "gold": [{"text": "§ 362 Abs. 1 BGB", "type": "NRM"}, {"text": "BAG 6. Dezember 2017 - 5 AZR 864/16 - Rn. 19", "type": "RS"}, {"text": "BGH 21. November 2013 - IX ZR 52/13 - Rn. 21", "type": "RS"}], "pred": [{"text": "BAG 6. Dezember 2017 - 5 AZR 864/16 - Rn. 19", "type": "RS"}, {"text": "BGH 21. November 2013 - IX ZR 52/13 - Rn. 21", "type": "RS"}], "raw": "[\n    {\n        \"text\": \"BAG 6. Dezember 2017 - 5 AZR 864/16 - Rn. 19\",\n        \"type\": \"RS\"\n    },\n    {\n        \"text\": \"BGH 21. November 2013 - IX ZR 52/13 - Rn. 21\",\n        \"type\": \"RS\"\n    }\n]"}
+{"i": 140, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 141, "valid": true, "gold": [{"text": "§ 1 AGG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 142, "valid": true, "gold": [{"text": "§ 14 Abs. 2 Satz 2 TzBfG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 143, "valid": true, "gold": [{"text": "BVerfG , Kammerbeschluss vom 23. Dezember 2016 - 2 BvR 2023/16 - juris Rn. 22", "type": "RS"}], "pred": [{"text": "BVerfG", "type": "ORG"}, {"text": "BVerfG", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"BVerfG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BVerfG\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 144, "valid": true, "gold": [{"text": "Gallner", "type": "PER"}], "pred": [{"text": "Gallner", "type": "NRM"}], "raw": "[{\"text\": \"Gallner\", \"type\": \"NRM\"}]"}
+{"i": 145, "valid": true, "gold": [{"text": "Kammerbeschluss des Bundesverfassungsgerichts vom 14. November 2016 - 2 BvR 31/14 - ( InfAuslR 2017 , 75 )", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 146, "valid": true, "gold": [{"text": "Grundgesetzes", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 147, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 148, "valid": true, "gold": [{"text": "§ 37 Abs. 1 TVöD", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 149, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 150, "valid": true, "gold": [{"text": "Landessozialgerichts Baden-Württemberg", "type": "ORG"}], "pred": [{"text": "Landessozialgerichts Baden-Württemberg", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Landessozialgerichts Baden-Württemberg\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 151, "valid": true, "gold": [{"text": "§ 547 Nr. 4 ZPO", "type": "NRM"}, {"text": "BGH 30. Oktober 2002 - XII ZR 345/00 - zu 1 der Gründe", "type": "RS"}, {"text": "27. März 2002 - XII ZR 203/99 - zu 4 der Gründe", "type": "RS"}, {"text": "Stein / Jonas / Jacobs ZPO 22. Aufl. § 547 Rn. 15", "type": "LIT"}, {"text": "MüKoZPO / Krüger 5. Aufl. § 547 Rn. 13", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 152, "valid": true, "gold": [{"text": "Bundesverfassungsgerichts", "type": "ORG"}, {"text": "BVerfGE 81 , 138 < 140 f. > ; 104 , 220 < 232 f. > ; 110 , 77 < 92 >", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 153, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 154, "valid": true, "gold": [{"text": "§ 65 Abs. 2 Satz 1 FGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 155, "valid": true, "gold": [{"text": "25. Senat ( Marken-Beschwerdesenat ) des Bundespatentgerichts", "type": "ORG"}, {"text": "Knoll", "type": "PER"}, {"text": "Kriener", "type": "PER"}, {"text": "Nielsen", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 156, "valid": true, "gold": [{"text": "§ 16 BetrAVG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 157, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 158, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 159, "valid": true, "gold": [{"text": "Art. 6 Abs. 1 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 160, "valid": true, "gold": [{"text": "Kleiber , ZfBR 1996 , 131", "type": "LIT"}, {"text": "Kleiber , Verkehrswertermittlung von Grundstücken , 8. Aufl. 2017 , VI Rn. 354 ff. , ders. / Fieseler in : Ernst / Zinkahn / Bielenberg / Krautzberger , BauGB , Stand August 2017 , § 153 Rn. 56 f.", "type": "LIT"}], "pred": [{"text": "Oberverwaltungsgericht", "type": "ORG"}, {"text": "Beklagten", "type": "NRM"}, {"text": "Qualitätsstichtag", "type": "NRM"}, {"text": "Wertermittlungsstichtag", "type": "NRM"}], "raw": "[\n    {\n        \"text\": \"Oberverwaltungsgericht\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Beklagten\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Qualitätsstichtag\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Wertermittlungsstichtag\",\n        \"type\": \"NRM\"\n    }\n]"}
+{"i": 161, "valid": true, "gold": [{"text": "§ 41c Abs 1 EStG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 162, "valid": true, "gold": [{"text": "Art. 33 Abs. 5 GG", "type": "NRM"}, {"text": "§ 4 Abs. 1 Satz 2 BeamtStG", "type": "NRM"}, {"text": "Staatsregierung des Freistaats Bayern", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 163, "valid": true, "gold": [{"text": "Art 19 Abs 4 GG", "type": "NRM"}, {"text": "BVerfGE 39 , 302 , 312 f", "type": "RS"}, {"text": "BVerfGE 68 , 193 , 205 ff", "type": "RS"}, {"text": "BVerfGE 75 , 192 , 197 ff", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 164, "valid": true, "gold": [{"text": "§ 86 Abs. 1 Halbs. 1 VwGO", "type": "NRM"}, {"text": "§ 133 Abs. 3 Satz 3 VwGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 165, "valid": true, "gold": [{"text": "X-GmbH", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 166, "valid": true, "gold": [{"text": "§ 2 Abs. 1 BetrAVG", "type": "NRM"}, {"text": "BetrAVG aF", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 167, "valid": true, "gold": [{"text": "Urteil des Landesarbeitsgerichts Baden-Württemberg vom 23. Juni 2015 - 9 Sa 77/14 -", "type": "RS"}], "pred": [{"text": "Landesarbeitsgerichts Baden-Württemberg", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Landesarbeitsgerichts Baden-Württemberg\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 168, "valid": true, "gold": [{"text": "§ 2 Abs 3 SGB X", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 169, "valid": true, "gold": [{"text": "BGH , a. a. O. - Dynamische Dokumentengenerierung", "type": "RS"}, {"text": "BGH , a. a. O. – Webseitenanzeige", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 170, "valid": true, "gold": [{"text": "Rz 43 und 44 des BFH-Urteils in BFHE 248 , 462 , BStBl II 2015 , 730", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 171, "valid": true, "gold": [{"text": "Gürsching / Stenger , a. a. O. , § 80 Rn. 8", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 172, "valid": true, "gold": [{"text": "S. Gesellschaft", "type": "ORG"}], "pred": [{"text": "S. Gesellschaft", "type": "ORG"}], "raw": "[{\"text\": \"S. Gesellschaft\", \"type\": \"ORG\"}]"}
+{"i": 173, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 174, "valid": true, "gold": [{"text": "St.", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 175, "valid": true, "gold": [{"text": "BAG 17. Oktober 2013 - 8 AZR 974/12 - Rn. 26", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 176, "valid": true, "gold": [{"text": "Bundesregierung", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 177, "valid": true, "gold": [{"text": "Art. 101 Abs. 1 Satz 2 GG", "type": "NRM"}], "pred": [{"text": "GG", "type": "REG"}, {"text": "Art. 101 Abs. 1 Satz 2", "type": "RS"}, {"text": "Rechtssache", "type": "NRM"}, {"text": "Richter", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"GG\",\n        \"type\": \"REG\"\n    },\n    {\n        \"text\": \"Art. 101 Abs. 1 Satz 2\",\n        \"type\": \"RS\"\n    },\n    {\n        \"text\": \"Rechtssache\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Richter\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 178, "valid": true, "gold": [{"text": "Gerichtshofs der Europäischen Union", "type": "ORG"}, {"text": "EuGH", "type": "ORG"}, {"text": "§ 16 Abs. 2 Satz 3 TV-L", "type": "REG"}, {"text": "Art. 45 Abs. 2 AEUV", "type": "NRM"}, {"text": "Art. 7 Abs. 1 der Freizügigkeitsverordnung", "type": "NRM"}, {"text": "Bundesrepublik Deutschland", "type": "LOC"}, {"text": "Europäischen Union", "type": "ORG"}], "pred": [{"text": "EuGH", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"EuGH\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 179, "valid": true, "gold": [{"text": "§ 77b SGB V", "type": "NRM"}, {"text": "HzV-Verträge", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 180, "valid": true, "gold": [{"text": "Art. 3 Abs. 1 GG", "type": "NRM"}, {"text": "§ 47 Abs. 1 Nr. 2 VwGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 181, "valid": true, "gold": [{"text": "Deutschland", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 182, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 183, "valid": true, "gold": [{"text": "§ 44 Abs. 1 Nr. 1 und 2 BNatSchG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 184, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 185, "valid": true, "gold": [{"text": "S …", "type": "PER"}, {"text": "M2 …", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 186, "valid": true, "gold": [{"text": "BGH , Beschluss vom 20. November 2013 - 3 StR 325/13 , NStZ-RR 2014 , 105", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 187, "valid": true, "gold": [{"text": "BAG 18. Dezember 2014 - 2 AZR 1004/13 - Rn. 17", "type": "RS"}, {"text": "10. April 2014 - 2 AZR 741/13 - Rn. 18", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 188, "valid": true, "gold": [{"text": "Bundesverfassungsgericht", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 189, "valid": true, "gold": [{"text": "§ 9 TzBfG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 190, "valid": true, "gold": [{"text": "VBL", "type": "ORG"}, {"text": "§ 6 TV IKK-BR", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 191, "valid": true, "gold": [{"text": "§ 7 Abs. 2 BetrAVG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 192, "valid": true, "gold": [{"text": "§ 38 InsO", "type": "NRM"}, {"text": "BGH 13. Oktober 2011 - IX ZB 80/10 - Rn. 7", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 193, "valid": true, "gold": [{"text": "BVerfGE 127 , 1 < 16 f. >", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 194, "valid": true, "gold": [{"text": "Internationale Gerichtshof", "type": "ORG"}], "pred": [{"text": "Internationale Gerichtshof", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Internationale Gerichtshof\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 195, "valid": true, "gold": [{"text": "Nr. 4.2.3 BV 2003.13", "type": "REG"}, {"text": "Abschnitt 5 Nr. 2 BV Soziale Richtlinien", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 196, "valid": true, "gold": [{"text": "TVöD", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 197, "valid": true, "gold": [{"text": "3. Zivilsenats des Oberlandesgerichts Dresden", "type": "ORG"}, {"text": "1. Kammer für Handelssachen des Landgerichts Dresden", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 198, "valid": true, "gold": [{"text": "§ 8 Abs. 2 Nr. 1 MarkenG", "type": "NRM"}, {"text": "EuGH GRUR 2012 , 610 ( Nr. 42 ) - Freixenet", "type": "RS"}, {"text": "GRUR 2008 , 608 , 611 ( Nr. 66 ) - EUROHYPO", "type": "RS"}, {"text": "BGH GRUR 2015 , 173 , 174 ( Nr. 15 ) - for you", "type": "RS"}, {"text": "GRUR 2014 , 565 , 567 ( Nr. 12 ) - smartbook", "type": "RS"}, {"text": "GRUR 2013 , 731 ( Nr. 11 ) - Kaleido", "type": "RS"}, {"text": "GRUR 2012 , 1143 ( Nr. 7 ) - Starsat", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 199, "valid": true, "gold": [{"text": "Amtsgericht Frankfurt am Main - Außenstelle Höchst -", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 200, "valid": true, "gold": [{"text": "§ 313a ZPO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 201, "valid": true, "gold": [{"text": "§ 8 Abs. 2 Nr. 1 MarkenG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 202, "valid": true, "gold": [{"text": "Urteil des FG Sachsen-Anhalt vom 30. April 2013 4 K 840/11 ( EFG 2013 , 1613 , nicht rechtskräftig , das Revisionsverfahren ist unter dem Az. XI R 8/14 anhängig und bis zu einer Entscheidung des Gerichtshofs der Europäischen Union - EuGH - im Verfahren C - 661/16 ausgesetzt )", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 203, "valid": true, "gold": [{"text": "Dohna-Jaeger", "type": "PER"}], "pred": [{"text": "Dohna-Jaeger", "type": "NRM"}], "raw": "[{\"text\": \"Dohna-Jaeger\", \"type\": \"NRM\"}]"}
+{"i": 204, "valid": true, "gold": [{"text": "§ 93a Abs. 2 BVerfGG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 205, "valid": true, "gold": [{"text": "Urteil des Landesarbeitsgerichts Nürnberg vom 15. Februar 2017 - 4 Sa 365/16 -", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 206, "valid": true, "gold": [{"text": "BVerfGE 14 , 288 < 299 > ; 22 , 241 < 252 >", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 207, "valid": true, "gold": [{"text": "§ 123 Abs 1 Nr 1 SGB VII", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 208, "valid": true, "gold": [{"text": "Suckow", "type": "PER"}], "pred": [{"text": "Suckow", "type": "NRM"}], "raw": "[{\"text\": \"Suckow\", \"type\": \"NRM\"}]"}
+{"i": 209, "valid": true, "gold": [{"text": "VCS", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 210, "valid": true, "gold": [{"text": "Art. 2 Abs. 2 GG", "type": "NRM"}, {"text": "BVerfGE 117 , 71 < 106 f. >", "type": "RS"}, {"text": "Europäische Menschenrechtskonvention", "type": "NRM"}, {"text": "BVerfGE 111 , 307 < 323 ff. >", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 211, "valid": true, "gold": [{"text": "§ 104 Abs. 13 AufenthG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 212, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 213, "valid": true, "gold": [{"text": "IKKn", "type": "ORG"}, {"text": "BKKn", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 214, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 215, "valid": true, "gold": [{"text": "BVerfGE 85 , 36 < 52 > ; 101 , 331 < 345 > ; 105 , 252 < 264 >", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 216, "valid": true, "gold": [{"text": "§ 16 Abs. 2 TVöD-AT ( Bund ) aF", "type": "REG"}, {"text": "TVöD", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 217, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 218, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 219, "valid": true, "gold": [{"text": "BFH-Urteile vom 21. Februar 2017 VIII R 56/14 , BFHE 257 , 112 , BStBl II 2017 , 694", "type": "RS"}, {"text": "BFHE 252 , 267 , BStBl II 2017 , 45", "type": "RS"}, {"text": "GAP-Reform 2003", "type": "REG"}, {"text": "vom 16. Oktober 2008 IV R 1/06 , BFHE 226 , 37 , BStBl II 2010 , 28", "type": "RS"}, {"text": "BFH-Urteile vom 19. Oktober 2006 III R 6/05 , BFHE 215 , 222 , BStBl II 2007 , 301 , Domain-Name", "type": "RS"}, {"text": "vom 28. Mai 1998 IV R 48/97 , BFHE 186 , 268 , BStBl II 1998 , 775 , Belieferungsrecht", "type": "RS"}, {"text": "vom 29. April 2009 IX R 33/08 , BFHE 225 , 361 , BStBl II 2010 , 958 , Milchlieferrecht", "type": "RS"}, {"text": "vom 17. März 2010 IV R 3/08 , BFHE 229 , 159 , BStBl II 2014 , 512 , Zuckerrübenlieferrecht", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 220, "valid": true, "gold": [{"text": "Immigration and Refugee Board of Canada", "type": "ORG"}], "pred": [{"text": "Immigration and Refugee Board of Canada", "type": "ORG"}, {"text": "Taliban", "type": "NRM"}], "raw": "[\n    {\n        \"text\": \"Immigration and Refugee Board of Canada\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Taliban\",\n        \"type\": \"NRM\"\n    }\n]"}
+{"i": 221, "valid": true, "gold": [{"text": "BGH GRUR 2016 , 934 , Rn. 12 – OUI", "type": "RS"}, {"text": "BGH GRUR 2013 , 731 , Rn. 13 – Kaleido", "type": "RS"}, {"text": "BGH GRUR 2012 , 270 , Rn. 11 – Link economy", "type": "RS"}, {"text": "BGH GRUR 2012 , 1143 , Rn. 9 – Starsat", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 222, "valid": true, "gold": [{"text": "Unternehmenssteuerfortentwicklungsgesetzes", "type": "NRM"}, {"text": "Bundesregierung", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 223, "valid": true, "gold": [{"text": "S.", "type": "PER"}, {"text": "S.", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 224, "valid": true, "gold": [{"text": "35. BImSchV", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 225, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 226, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 227, "valid": true, "gold": [{"text": "§ 33 Abs 1 SGB X.", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 228, "valid": true, "gold": [{"text": "Limperg", "type": "PER"}], "pred": [{"text": "Limperg", "type": "LOC"}], "raw": "[{\"text\": \"Limperg\", \"type\": \"LOC\"}]"}
+{"i": 229, "valid": true, "gold": [{"text": "§ 33 Abs. 1 Nr. 1 i. V. m. § 1 Nr. 1 DesignG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 230, "valid": true, "gold": [{"text": "§ 1 Abs. 2 Satz 1 MiLoG", "type": "NRM"}, {"text": "BAG 20. September 2017 - 10 AZR 171/16 - Rn. 24", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 231, "valid": true, "gold": [{"text": "Art. 19 Abs. 4 und Art. 3 Abs. 1 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 232, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 233, "valid": true, "gold": [{"text": "§ 43 Abs. 1 Satz 3 i. V. m. § 125b Nr. 4 MarkenG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 234, "valid": true, "gold": [{"text": "§ 34 Abs. 1 BauGB", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 235, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 236, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 237, "valid": true, "gold": [{"text": "Krumbiegel", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 238, "valid": true, "gold": [{"text": "§ 133 Abs. 3 Satz 3 VwGO", "type": "NRM"}, {"text": "BVerwG , Beschlüsse vom 29. Januar 1975 - 4 B 60.74 - Buchholz 310 § 132 VwGO Nr. 129", "type": "RS"}, {"text": "vom 21. Dezember 1977 - 7 B 109.77 - Buchholz 310 § 132 VwGO Nr. 160", "type": "RS"}, {"text": "vom 20. Dezember 1995 - 6 B 35.95 - Buchholz 310 § 132 Abs. 2 Ziff. 1 VwGO Nr. 9 S. 11 f.", "type": "RS"}, {"text": "vom 23. April 1996 - 11 B 96.95 - Buchholz 310 § 132 Abs. 2 Ziff. 1 VwGO Nr. 10 S. 14", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 239, "valid": true, "gold": [{"text": "BVerwG 29. November 2012 - 2 C 6.11 - Rn. 16 , BVerwGE 145 , 185", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 240, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 241, "valid": true, "gold": [{"text": "Kirchhof", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 242, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 243, "valid": true, "gold": [{"text": "Art. 33 Abs. 4 und 5 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 244, "valid": true, "gold": [{"text": "Schweiz", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 245, "valid": true, "gold": [{"text": "Gesetz zur Änderung und Ergänzung bewertungsrechtlicher Vorschriften und des Einkommensteuergesetzes 1970", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 246, "valid": true, "gold": [{"text": "§ 116 Abs. 3 Satz 3 der Finanzgerichtsordnung", "type": "NRM"}, {"text": "FGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 247, "valid": true, "gold": [{"text": "Art 101 Abs 1 S 2 GG", "type": "NRM"}, {"text": "BVerfG < Kammer > Beschluss vom 11. 3. 2013 - 1 BvR 2853/11 - Juris RdNr 25", "type": "RS"}], "pred": [{"text": "GG", "type": "REG"}, {"text": "BVerfG", "type": "ORG"}, {"text": "Kammer", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"GG\",\n        \"type\": \"REG\"\n    },\n    {\n        \"text\": \"BVerfG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Kammer\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 248, "valid": true, "gold": [{"text": "§ 13 Abs 2 SGB XII", "type": "NRM"}, {"text": "§ 27a Abs 4 Satz 1 SGB XII", "type": "NRM"}, {"text": "Regelbedarfsermittlungsgesetzes", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 249, "valid": true, "gold": [{"text": "BVerfG-Urteil vom 21. Februar 1961 1 BvR 314/60 , BVerfGE 12 , 180 , BStBl I 1961 , 63 , unter B. II.", "type": "RS"}, {"text": "BFH-Beschlüsse vom 5. März 2001 IX B 90/00 , BFHE 195 , 205 , BStBl II 2001 , 405", "type": "RS"}, {"text": "vom 22. Dezember 2003 IX B 177/02 , BFHE 204 , 39 , BStBl II 2004 , 367", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 250, "valid": true, "gold": [{"text": "§ 278 BGB", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 251, "valid": true, "gold": [{"text": "§ 61 Nr. 5 StGB", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 252, "valid": true, "gold": [{"text": "Art. 19 Abs. 4 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 253, "valid": true, "gold": [{"text": "Verwaltungsgericht Gelsenkirchen", "type": "ORG"}, {"text": "Duisburg", "type": "LOC"}, {"text": "Egeln", "type": "LOC"}, {"text": "München", "type": "LOC"}, {"text": "Velbert", "type": "LOC"}], "pred": [{"text": "Gelsenkirchen", "type": "ORG"}, {"text": "Duisburg", "type": "ORG"}, {"text": "Egeln", "type": "ORG"}, {"text": "München", "type": "ORG"}, {"text": "Velbert", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Gelsenkirchen\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Duisburg\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Egeln\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"München\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Velbert\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 254, "valid": true, "gold": [{"text": "§ 27 Abs 1 S 2 Nr 3 Fall 1 SGB V", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 255, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 256, "valid": true, "gold": [{"text": "BFH Beschlüsse vom 27. 3. 1997 - XI B 190/96 - Juris RdNr 24", "type": "RS"}, {"text": "vom 11. 1. 1995 - IV B 104/93 - Juris RdNr 27", "type": "RS"}, {"text": "vom 29. 8. 2001 - IX B 3/01 - Juris RdNr 8", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 257, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 258, "valid": true, "gold": [{"text": "BVerwG , Urteil vom 27. September 2017 - 6 C 32.16 - GewArch 2018 , 76 Rn. 21 ff.", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 259, "valid": true, "gold": [{"text": "Oberlandesgerichts Düsseldorf", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 260, "valid": true, "gold": [{"text": "Handelsgesetzbuch", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 261, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 262, "valid": true, "gold": [{"text": "BGH , Beschlüsse vom 8. September 2016 - 1 StR 346/16 , NStZ-RR 2016 , 379 , 380", "type": "RS"}, {"text": "vom 29. Januar 2014 - 4 StR 254/13 , BGHSt 59 , 172 , 174 f.", "type": "RS"}, {"text": "vom 11. September 2014 - 4 StR 148/14 , NJW 2014 , 3173", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 263, "valid": true, "gold": [{"text": "Art. 8 der Richtlinie 2008 / 94 / EG", "type": "NRM"}, {"text": "Betriebsrentengesetzes", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 264, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 265, "valid": true, "gold": [{"text": "Jaguar", "type": "ORG"}, {"text": "Land Rover", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 266, "valid": true, "gold": [{"text": "§ 35c Abs 1 SGB V", "type": "NRM"}, {"text": "§ 135 Abs 1 S 4 SGB V", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 267, "valid": true, "gold": [{"text": "Ö.", "type": "PER"}, {"text": "F.", "type": "PER"}, {"text": "Z.", "type": "PER"}], "pred": [{"text": "F.", "type": "NRM"}, {"text": "Z.", "type": "NRM"}], "raw": "[\n    {\n        \"text\": \"F.\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Z.\",\n        \"type\": \"NRM\"\n    }\n]"}
+{"i": 268, "valid": true, "gold": [{"text": "Einkommensteuergesetz", "type": "NRM"}, {"text": "Geserich , in : Kirchhof / Söhn / Mellinghoff , EStG , § 9 Rz G 60", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 269, "valid": true, "gold": [{"text": "Bundesrepublik Deutschland", "type": "LOC"}], "pred": [{"text": "Bundesrepublik Deutschland", "type": "ORG"}, {"text": "Deutschland", "type": "REG"}, {"text": "Beschwerdeführerin", "type": "NRM"}], "raw": "[{\"text\": \"Bundesrepublik Deutschland\", \"type\": \"ORG\"}, {\"text\": \"Deutschland\", \"type\": \"REG\"}, {\"text\": \"Beschwerdeführerin\", \"type\": \"NRM\"}]"}
+{"i": 270, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 271, "valid": true, "gold": [{"text": "Bundesgerichtshof", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 272, "valid": true, "gold": [{"text": "MünchKommBGB / Artz , aaO", "type": "LIT"}, {"text": "Staudinger / V. Emmerich , aaO", "type": "LIT"}, {"text": "Senatsurteil vom 10. November 2010 - VIII ZR 300/09 , NJW 2011 , 295 Rn. 14", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 273, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 274, "valid": true, "gold": [{"text": "§ 1 Abs. 1 Satz 2 Nr. 1 KWG", "type": "NRM"}, {"text": "BT- Drucks. 15/3641 , S. 36", "type": "LIT"}, {"text": "BGH , Urteil vom 16. Mai 2017 - VI ZR 266/16 , NJW 2017 , 2463", "type": "RS"}, {"text": "Urteil vom 10. Februar 2015 - VI ZR 569/13 , NJW-RR 2015 , 675 , 676", "type": "RS"}, {"text": "Schäfer in Boos / Fischer / Schulter-Mattler , KWG , 5. Aufl. , § 1 Rn 46", "type": "LIT"}, {"text": "Gehrlein , WM 2017 , 1385 , 1386", "type": "LIT"}, {"text": "BaFin", "type": "ORG"}, {"text": "Einlagengeschäfts “ , Stand März 2014 , NZG 2014 , 379 , 381", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 275, "valid": true, "gold": [{"text": "Jena", "type": "LOC"}, {"text": "DPMA", "type": "ORG"}, {"text": "Jena", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 276, "valid": true, "gold": [{"text": "T.", "type": "PER"}, {"text": "S.", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 277, "valid": true, "gold": [{"text": "§ 613a Abs. 6 BGB", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 278, "valid": true, "gold": [{"text": "\" Mutterschafts-Richtlinien \"", "type": "REG"}, {"text": "Gemeinsamen Bundesausschusses", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 279, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 280, "valid": true, "gold": [{"text": "Bundesgerichtshofs", "type": "ORG"}, {"text": "Bundesgerichtshof", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 281, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 282, "valid": true, "gold": [{"text": "BFH-Urteil vom 9. November 2017 III R 10/16 , BFHE 260 , 9 , Rz 35 f.", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 283, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 284, "valid": true, "gold": [{"text": "S.", "type": "PER"}, {"text": "Help Food", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 285, "valid": true, "gold": [{"text": "BGH Mitt. 1995 , 184 - quattro", "type": "RS"}, {"text": "GRUR 2000 , 231 , 232 - FÜNFER", "type": "RS"}, {"text": "BPatG , Beschluss vom 30. Januar 2008 , 29 W ( pat ) 92/04 - DUO", "type": "RS"}, {"text": "Beschluss vom 27. Januar 2010 , 28 W ( pat ) 96/09 - TRIO", "type": "RS"}, {"text": "Ströbele / Hacker / Thiering , a. a. O. , § 8 , Rdnr. 508", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 286, "valid": true, "gold": [{"text": "Bayerischen Landessozialgerichts", "type": "ORG"}, {"text": "Sozialgerichts München", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 287, "valid": true, "gold": [{"text": "BFH-Urteile vom 10. Juli 1996 I R 108- 109/95 , BFHE 181 , 277 , BStBl II 1997 , 230", "type": "RS"}, {"text": "vom 17. Mai 2000 I R 50/98 , BFHE 192 , 92 , BStBl II 2001 , 558", "type": "RS"}, {"text": "BFH-Beschluss vom 6. November 2007 I R 72/06 , BFHE 219 , 545 , BStBl II 2009 , 246", "type": "RS"}, {"text": "Jürgens in Hidien / Jürgens , a. a. O. , § 5 Rz 421", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 288, "valid": true, "gold": [{"text": "Senatsbeschluss vom 12. 7. 2012 - B 13 R 463/11 B - juris RdNr 12", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 289, "valid": true, "gold": [{"text": "KEF", "type": "ORG"}, {"text": "§ 7 Abs. 2 RFinStV", "type": "REG"}], "pred": [{"text": "KEF", "type": "RS"}, {"text": "RFinStV", "type": "RS"}], "raw": "[\n    {\n        \"text\": \"KEF\",\n        \"type\": \"RS\"\n    },\n    {\n        \"text\": \"RFinStV\",\n        \"type\": \"RS\"\n    }\n]"}
+{"i": 290, "valid": true, "gold": [{"text": "BFH-Urteil in BFH / NV 2011 , 458 , Rz 24", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 291, "valid": true, "gold": [{"text": "Art. 3 Abs. 1 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 292, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 293, "valid": true, "gold": [{"text": "Syrien", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 294, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 295, "valid": true, "gold": [{"text": "§ 128 Abs 1 S 1 SGG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 296, "valid": true, "gold": [{"text": "§ 8 Abs 2 Nr 1 SGB VII", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 297, "valid": true, "gold": [{"text": "BGH GRUR 2014 , 780 – Liquidrom", "type": "RS"}, {"text": "Ströbele / Hacker , MarkenG , 11. Aufl. , § 8 Rn. 877", "type": "LIT"}, {"text": "Ingerl / Rohnke , MarkenG , 3. Auflage , § 8 Rn. 308", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 298, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 299, "valid": true, "gold": [{"text": "§ 2 Abs. 1 Satz 1 VetbKostG", "type": "NRM"}, {"text": "Art. 27 Abs. 4 Buchst. a i. V. m. Anhang VI der Verordnung ( EG ) Nr. 882/2004", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 300, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 301, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 302, "valid": true, "gold": [{"text": "§ 138 Abs 5 Nr 1 SGB III", "type": "NRM"}, {"text": "§§ 137 Abs 1 Nr 1 , 138 Abs 1 Nr 3 SGB III", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 303, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 304, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 305, "valid": true, "gold": [{"text": "§ 35a Abs. 3 Satz 1 EStG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 306, "valid": true, "gold": [{"text": "§ 14 Abs. 1 Satz 2 Nr. 4 TzBfG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 307, "valid": true, "gold": [{"text": "Kstraße", "type": "LOC"}, {"text": "F", "type": "LOC"}, {"text": "§ 2 KonzernJob-TicketTV", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 308, "valid": true, "gold": [{"text": "Wahlordnung", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 309, "valid": true, "gold": [{"text": "BAG 24. September 2014 - 5 AZR 611/12 - Rn. 32 , BAGE 149 , 144", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 310, "valid": true, "gold": [{"text": "§ 62 Abs. 3 Satz 1 Nr. 1a AufenthG", "type": "NRM"}, {"text": "§ 58a AufenthG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 311, "valid": true, "gold": [{"text": "DDR", "type": "LOC"}, {"text": "DDR", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 312, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 313, "valid": true, "gold": [{"text": "Krüger", "type": "PER"}], "pred": [{"text": "Krüger", "type": "NRM"}], "raw": "[{\"text\": \"Krüger\", \"type\": \"NRM\"}]"}
+{"i": 314, "valid": true, "gold": [{"text": "Jäger", "type": "PER"}], "pred": [{"text": "Jäger", "type": "NRM"}], "raw": "[{\"text\": \"Jäger\", \"type\": \"NRM\"}]"}
+{"i": 315, "valid": true, "gold": [{"text": "Art. 9 Abs. 3 GG", "type": "NRM"}, {"text": "Art. 33 Abs. 5 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 316, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 317, "valid": true, "gold": [{"text": "§ 139 Abs. 5 i. V. m. Abs. 2 WDO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 318, "valid": true, "gold": [{"text": "Ungarns", "type": "LOC"}], "pred": [{"text": "Ungarn", "type": "LOC"}], "raw": "[{\"text\": \"Ungarn\", \"type\": \"LOC\"}]"}
+{"i": 319, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 320, "valid": true, "gold": [{"text": "Rundfunkgebührenstaatsvertrags", "type": "REG"}, {"text": "Art. 2 des 15. Rundfunkänderungsstaatsvertrags", "type": "REG"}], "pred": [{"text": "Verwaltungsgerichtshof", "type": "ORG"}, {"text": "Rundfunkgebührenstaatsvertrags", "type": "RS"}, {"text": "Rundfunkänderungsstaatsvertrags", "type": "RS"}], "raw": "[\n    {\n        \"text\": \"Verwaltungsgerichtshof\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Rundfunkgebührenstaatsvertrags\",\n        \"type\": \"RS\"\n    },\n    {\n        \"text\": \"Rundfunkänderungsstaatsvertrags\",\n        \"type\": \"RS\"\n    }\n]"}
+{"i": 321, "valid": true, "gold": [{"text": "§ 171 SGG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 322, "valid": true, "gold": [{"text": "§ 73a Abs 1 S 1 SGG", "type": "NRM"}, {"text": "§ 121 Abs 1 ZPO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 323, "valid": true, "gold": [{"text": "Urteile vom 30. Juni 2010 ( BFHE 230 , 78 ; 230 , 93 )", "type": "RS"}, {"text": "§ 76 Abs. 1 und Abs. 3 Nr. 1 BewG", "type": "NRM"}], "pred": [{"text": "BFHE 230, 78", "type": "REG"}, {"text": "BFHE 230, 93", "type": "REG"}], "raw": "[\n    {\n        \"text\": \"BFHE 230, 78\",\n        \"type\": \"REG\"\n    },\n    {\n        \"text\": \"BFHE 230, 93\",\n        \"type\": \"REG\"\n    }\n]"}
+{"i": 324, "valid": true, "gold": [{"text": "T. D.", "type": "PER"}, {"text": "§ 179 Abs. 1 Nr. 1 , Abs. 5 Nr. 1 StGB", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 325, "valid": true, "gold": [{"text": "Verwaltungsgerichtsordnung", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 326, "valid": true, "gold": [{"text": "§ 13a StPO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 327, "valid": true, "gold": [{"text": "LStR", "type": "REG"}, {"text": "LStR R 39b 2 Abs 2 S 2 Nr 3", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 328, "valid": true, "gold": [{"text": "BSG SozR 3 - 1500 § 160a Nr 34 S 70", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 329, "valid": true, "gold": [{"text": "MDK", "type": "ORG"}, {"text": "MDK", "type": "ORG"}, {"text": "§ 276 SGB V", "type": "NRM"}, {"text": "§ 275 Abs 1c S 2 SGB V", "type": "NRM"}, {"text": "BSGE 111 , 58 = SozR 4 - 2500 § 109 Nr 24 , RdNr 29", "type": "RS"}, {"text": "BSGE 112 , 141 = SozR 4 - 2500 § 275 Nr 8 , RdNr 25", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 330, "valid": false, "gold": [{"text": "T. D.", "type": "PER"}], "pred": [], "raw": "[\n    {\n        \"text\": \"Landgericht\",\n        \"type\": \"REG\"\n    },\n    {\n        \"text\": \"Tateinheit\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"T. D.\",\n        \"type\": \"PER\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"type\": \"LOC\"\n    },\n    {\n        \"text\": \"Tate\",\n        \"t"}
+{"i": 331, "valid": false, "gold": [{"text": "§§ 62 Abs. 1 Satz 1 , 63 Abs. 1 Satz 1 Nr. 1 i. V. m. § 32 Abs. 4 Satz 1 Nr. 2 Buchst. c EStG", "type": "NRM"}], "pred": [], "raw": "[\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n    },\n    {\n        \"text\": \"Kind\",\n        \"type\": \"NRM\"\n  "}
+{"i": 332, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 333, "valid": true, "gold": [{"text": "§ 8 Abs. 2 Nr. 1 MarkenG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 334, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 335, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 336, "valid": true, "gold": [{"text": "Urteil des Finanzgerichts Münster vom 15. Februar 2017 13 K 4041/15 E", "type": "RS"}], "pred": [{"text": "Finanzgerichts Münster", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Finanzgerichts Münster\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 337, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 338, "valid": true, "gold": [{"text": "AAÜG", "type": "NRM"}, {"text": "DDR", "type": "LOC"}, {"text": "Bundesrepublik", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 339, "valid": true, "gold": [{"text": "VO Deutschland", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 340, "valid": true, "gold": [{"text": "Gerichtshof der Europäischen Union", "type": "ORG"}, {"text": "§ 4 Nr. 2 der Rahmenvereinbarung über Teilzeitarbeit", "type": "NRM"}, {"text": "EuGH 22. April 2010 - C- 486/08 - [ Zentralbetriebsrat der Landeskrankenhäuser Tirols ] Rn. 35", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 341, "valid": true, "gold": [{"text": "Markenstelle für Klasse 35 des Deutschen Patent- und Markenamts", "type": "ORG"}, {"text": "§§ 37 Abs. 1 , 8 Abs. 2 Nr. 1 MarkenG", "type": "NRM"}], "pred": [{"text": "Markenstelle", "type": "ORG"}, {"text": "Deutschen Patent- und Markenamts", "type": "ORG"}, {"text": "MarkenG", "type": "ORG"}], "raw": "[{\"text\": \"Markenstelle\", \"type\": \"ORG\"}, {\"text\": \"Deutschen Patent- und Markenamts\", \"type\": \"ORG\"}, {\"text\": \"MarkenG\", \"type\": \"ORG\"}]"}
+{"i": 342, "valid": true, "gold": [{"text": "§ 48 Abs. 1 Nrn. 2 bis 5 i. V. m. § 40 Abs. 2 FGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 343, "valid": true, "gold": [{"text": "Beschluss des Landesarbeitsgerichts Bremen vom 27. Juli 2016 - 3 TaBV 2/16 -", "type": "RS"}], "pred": [{"text": "Landesarbeitsgerichts Bremen", "type": "ORG"}, {"text": "TaBV", "type": "REG"}], "raw": "[{\"text\": \"Landesarbeitsgerichts Bremen\", \"type\": \"ORG\"}, {\"text\": \"TaBV\", \"type\": \"REG\"}]"}
+{"i": 344, "valid": true, "gold": [{"text": "NUB-Vereinbarung", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 345, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 346, "valid": true, "gold": [{"text": "Bundesverfassungsgerichts", "type": "ORG"}, {"text": "Bundesamt für Migration und Flüchtlinge", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 347, "valid": true, "gold": [{"text": "Kley", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 348, "valid": true, "gold": [{"text": "§ 84 Abs. 1 SGB IX aF", "type": "NRM"}, {"text": "BAG 22. Oktober 2015 - 2 AZR 720/14 - Rn. 76 , BAGE 153 , 138", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 349, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 350, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 351, "valid": true, "gold": [{"text": "Art. 11 Abs. 2 Satz 2 EMRK", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 352, "valid": true, "gold": [{"text": "§ 160a Abs 2 S 3 SGG", "type": "NRM"}, {"text": "BSG Beschluss vom 26. 6. 1975 - 12 BJ 12/75 - SozR 1500 § 160a Nr 7 S 10", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 353, "valid": true, "gold": [{"text": "§ 13a StPO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 354, "valid": true, "gold": [{"text": "§ 133 Abs. 1 InsO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 355, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 356, "valid": true, "gold": [{"text": "IP-Zusage", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 357, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 358, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 359, "valid": true, "gold": [{"text": "Bundespatentgericht", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 360, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 361, "valid": true, "gold": [{"text": "BVerfG , Beschluss der 3. Kammer des Ersten Senats vom 24. Juli 2015 - 1 BvR 2501/13 - , juris , Rn. 13", "type": "RS"}, {"text": "BVerfGE 43 , 130 < 136 > ; 93 , 266 < 292 >", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 362, "valid": true, "gold": [{"text": "B.", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 363, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 364, "valid": true, "gold": [{"text": "§ 132 Abs. 2 Nr. 1 VwGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 365, "valid": true, "gold": [{"text": "Nr. 2.2 BV 2003.13", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 366, "valid": true, "gold": [{"text": "Electronicon-GmbH G.", "type": "ORG"}, {"text": "B. Kondensatoren-GmbH", "type": "ORG"}], "pred": [{"text": "Electronicon-GmbH", "type": "ORG"}, {"text": "B. Kondensatoren-GmbH", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Electronicon-GmbH\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"B. Kondensatoren-GmbH\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 367, "valid": true, "gold": [{"text": "Art. 74 Abs. 1 Nr. 1 i. V. m. Art. 72 Abs. 1 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 368, "valid": true, "gold": [{"text": "§ 2.6 Abs. 2 TV Sonderzahlungen 2006", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 369, "valid": true, "gold": [{"text": "Urteil des Bundesfinanzhofs ( BFH ) vom 22. März 2016 VIII R 58/13 ( BFHE 253 , 495 , BStBl II 2016 , 774 )", "type": "RS"}], "pred": [{"text": "BFH", "type": "ORG"}, {"text": "BFHE", "type": "ORG"}, {"text": "FG", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"BFH\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BFHE\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"FG\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 370, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 371, "valid": true, "gold": [{"text": "BGH , Urteil vom 21. Juni 2016 - IX ZR 475/15 , VersR 2016 , 1330 , 1331", "type": "RS"}, {"text": "Urteil vom 20. Februar 2014 - IX ZR 137/13 , NJW-RR 2014 , 937 , 938", "type": "RS"}, {"text": "Urteil vom 18. Mai 1995 - IX ZR 108/94 , BGHZ 130 , 19 , 25", "type": "RS"}, {"text": "§ 3 AGBG", "type": "NRM"}, {"text": "Basedow in : Münch. Komm. z. BGB , 7. Aufl. , § 305c Rn. 6", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 372, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 373, "valid": true, "gold": [{"text": "§ 14 Abs. 1 Satz 2 Nr. 4 TzBfG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 374, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 375, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 376, "valid": true, "gold": [{"text": "M", "type": "LOC"}, {"text": "Kommunalen Arbeitgeberverband Sachsen e. V.", "type": "ORG"}, {"text": "Tarifvertrag zur Anpassung des Tarifrechts - Manteltarifrechtliche Vorschriften -", "type": "REG"}, {"text": "BAT-O", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 377, "valid": true, "gold": [{"text": "§ 173 Abs. 1 Nr. 1 AO", "type": "NRM"}, {"text": "§ 7 g EStG a. F.", "type": "NRM"}, {"text": "§ 115 Abs. 2 Nr. 1 FGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 378, "valid": true, "gold": [{"text": "BAG 17. Oktober 2013 - 8 AZR 974/12 - Rn. 27", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 379, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 380, "valid": true, "gold": [{"text": "§ 173 Abs. 1 Nr. 1 AO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 381, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 382, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 383, "valid": true, "gold": [{"text": "Bundesverwaltungsgerichts", "type": "ORG"}, {"text": "§ 86 Abs. 1 VwGO", "type": "NRM"}, {"text": "BVerwG , Beschluss vom 12. Dezember 2017 - 6 B 30.17 [ ECLI : DE : BVerwG : 2017 : 121217 B6B30 . 17.0 ] - juris Rn. 14", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 384, "valid": true, "gold": [{"text": "Jobcenters Landkreis W", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 385, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 386, "valid": true, "gold": [{"text": "§ 160 Abs 2 Nr 1 SGG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 387, "valid": true, "gold": [{"text": "BGH GRUR 2010 , 729 , 732 Rn. 40 – MIXI", "type": "RS"}, {"text": "Hacker , a. a. O. , § 9 Rn. 488", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 388, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 389, "valid": true, "gold": [{"text": "Keukenschrijver , Patentnichtigkeitsverfahren , 6. Aufl. , Rn. 405", "type": "LIT"}], "pred": [{"text": "rechtsgeschäftliche", "type": "REG"}, {"text": "Patentnichtigkeitsverfahren", "type": "LIT"}], "raw": "[{\"text\": \"rechtsgeschäftliche\", \"type\": \"REG\"}, {\"text\": \"Patentnichtigkeitsverfahren\", \"type\": \"LIT\"}]"}
+{"i": 390, "valid": true, "gold": [{"text": "Bundesgerichtshofs", "type": "ORG"}, {"text": "BGH", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 391, "valid": false, "gold": [{"text": "Fezer , Markenrecht , 4. Aufl. , § 14 MarkenG Rn. 860", "type": "LIT"}, {"text": "Ebert-Weidenfeller in : Achenbach / Ransiek / Rönnau , Handbuch des Wirtschaftsstrafrechts , 4. Aufl. , Kapitel Markenstrafrecht Rn. 69", "type": "LIT"}, {"text": "BGH , Urteil vom 10. Juni 1998 - 5 StR 72/98 , StV 1998 , 663", "type": "RS"}], "pred": [], "raw": "[{\"text\": \"Markenrecht\", \"type\": \"RS\"}, {\"text\": \"MarkenG\", \"type\": \"RS\"}, {\"text\": \"MarkenG Rn. 860\", \"type\": \"RS\"}, {\"text\": \"Achenbach / Ransiek / Rönnau\", \"type\": \"RS\"}, {\"text\": \"Handbuch des Wirtschaftsstrafrechts\", \"type\": \"RS\"}, {\"text\": \"Wirtschaftsstrafrechts\", \"type\": \"RS\"}, {\"text\": \"StV\", \"type\": \"RS\"}, {\"text\": \"StV 1998\", \"type\": \"RS\"}, {\"text\": \"5 StR 72/98\", \"type\": \"RS\"}, {\"text\": \"5 StR\", \"type\": \"RS\"}, {\"text\": \"5 StR 72/98\", \"type\": \"RS\"}, {\"text\": \"5 StR\", \"type\": \"RS\"}, {\"text\": \"5 StR 72/98\", \"type\": \"RS\"}, {\"text\": \"5 StR\", \"type\": \"RS\"}, {\"text\": \"5 StR 72/98\", \"type\": \"RS\"}, {\"text\": \"5 StR\", \"type\": \"RS\"}, {\"text\": \"5 StR 72/98\", \"type\": \"RS\"}, {\"text\": \"5 StR\", \"type\": \"RS\"}, {\"text\": \"5 StR 72/98\", \"type\": \"RS\"}, {\"text\": \"5 StR\", \"type\": \"RS\"}, {\"text\": \"5 StR 72/98\", \"type\": \"RS\"}, {\"text\": \"5 StR\", \"type\": \"RS\"}, {\"text\": \"5 StR 72/98\", \"type\": \"RS"}
+{"i": 392, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 393, "valid": true, "gold": [{"text": "§ 7 Satz 2 Hs. 2 GewStG", "type": "NRM"}, {"text": "Bericht der Bundesregierung vom 18. April 2001 a. a. O. unter B. I. 6", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 394, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 395, "valid": true, "gold": [{"text": "Sale Agreements", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 396, "valid": true, "gold": [{"text": "BVerwG , Beschluss vom 19. August 1997 - 7 B 261.97 - Buchholz 310 § 133 <n.F.> VwGO Nr. 26 S. 14", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 397, "valid": true, "gold": [{"text": "Wemheuer", "type": "PER"}], "pred": [{"text": "Wemheuer", "type": "NRM"}], "raw": "[{\"text\": \"Wemheuer\", \"type\": \"NRM\"}]"}
+{"i": 398, "valid": true, "gold": [{"text": "Rachor", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 399, "valid": true, "gold": [{"text": "§ 18 VwGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 400, "valid": true, "gold": [{"text": "Linck", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 401, "valid": true, "gold": [{"text": "Bundesverfassungsgerichts", "type": "ORG"}, {"text": "BVerfG , Beschluss der Beschwerdekammer vom 30. August 2016 - 2 BvC 26/14 - Vz 1/16 - , juris , Rn. 23", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 402, "valid": true, "gold": [{"text": "X-EWIV", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 403, "valid": true, "gold": [{"text": "Art. 4 Abs. 1 und 2 GG", "type": "NRM"}, {"text": "BVerfG , Urteil vom 24. September 2003 - 2 BvR 1436/02 - BVerfGE 108 , 282 < 301 >", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 404, "valid": true, "gold": [{"text": "Nordrhein-Westfalen", "type": "LOC"}], "pred": [{"text": "FA", "type": "ORG"}, {"text": "Land Nordrhein-Westfalen", "type": "LOC"}], "raw": "[{\"text\": \"FA\", \"type\": \"ORG\"}, {\"text\": \"Land Nordrhein-Westfalen\", \"type\": \"LOC\"}]"}
+{"i": 405, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 406, "valid": true, "gold": [{"text": "§§ 5 und 6 RBStV", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 407, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 408, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 409, "valid": true, "gold": [{"text": "Buggingen", "type": "LOC"}, {"text": "Müllheim", "type": "LOC"}, {"text": "Auggen", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 410, "valid": true, "gold": [{"text": "BAG 21. Juli 2005 - 6 AZR 592/04 - zu II 2 e der Gründe , BAGE 115 , 225", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 411, "valid": true, "gold": [{"text": "Syrien", "type": "LOC"}, {"text": "Iraq", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 412, "valid": false, "gold": [], "pred": [], "raw": "[ KLÄGER ] aus der bankmäßigen Geschäftsverbindung ( insbesondere aus laufender Rechnung , Krediten und Darlehen jeder Art einschließlich etwaiger gesetzlicher Ansprüche und Wechseln ) \" dienten . []"}
+{"i": 413, "valid": true, "gold": [{"text": "§ 77 Abs 3 S 3 Nr 1 SGB VI", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 414, "valid": true, "gold": [{"text": "§ 32 Abs. 1 BVerfGG", "type": "NRM"}, {"text": "Bundesverfassungsgericht", "type": "ORG"}, {"text": "BVerfGE 111 , 147", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 415, "valid": true, "gold": [{"text": "BGH GRUR 2012 , 1139 , Nr. 23 , 30 - Weinkaraffe", "type": "RS"}, {"text": "Eichmann / v. Falckenstein / Kühne , a. a. O. , § 37 Rn. 11", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 416, "valid": true, "gold": [{"text": "Markenstelle für Klasse 42 des Deutschen Patent- und Markenamts", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 417, "valid": false, "gold": [{"text": "§ 2.6 Abs. 2 TV Sonderzahlungen 2006", "type": "REG"}, {"text": "BAG 5. August 1992 - 10 AZR 208/91 - [ zu einer gleichlautenden Tarifvorschrift für das metallverarbeitende Handwerk in Nordrhein-Westfalen ]", "type": "RS"}, {"text": "15. Januar 2014 - 10 AZR 297/13 - [ zu einer gleichlautenden Tarifvorschrift für die Metall- und Elektroindustrie in Südbaden und Südwürttemberg-Hohenzollern ]", "type": "RS"}], "pred": [], "raw": "[\n    {\n        \"text\": \"TV Sonderzahlungen\",\n        \"type\": \"REG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BAG\",\n        \"type\": \"ORG\"\n    "}
+{"i": 418, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 419, "valid": true, "gold": [{"text": "BGH GRUR 2013 , 833 , 836 Rn. 41 – Culinaria / Villa Culinaria", "type": "RS"}, {"text": "Hacker , a. a. O. , § 9 Rn. 160", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 420, "valid": true, "gold": [{"text": "§ 1 Abs. 2 BetrAVG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 421, "valid": true, "gold": [{"text": "BAG 16. Mai 2012 - 4 AZR 290/10 - Rn. 25", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 422, "valid": true, "gold": [{"text": "§ 407a Abs 2 S 2 ZPO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 423, "valid": true, "gold": [{"text": "§ 14 Abs. 2 TzBfG", "type": "NRM"}, {"text": "BTDrucks 14/4374 , S. 1", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 424, "valid": true, "gold": [{"text": "§ 93 Abs. 2 BbgHG", "type": "NRM"}, {"text": "§ 68 Abs. 4 Satz 2 BbgHG a. F.", "type": "NRM"}], "pred": [{"text": "Hochschule", "type": "ORG"}, {"text": "Beamter", "type": "REG"}, {"text": "BbgHG", "type": "RS"}], "raw": "[\n    {\n        \"text\": \"Hochschule\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Beamter\",\n        \"type\": \"REG\"\n    },\n    {\n        \"text\": \"BbgHG\",\n        \"type\": \"RS\"\n    }\n]"}
+{"i": 425, "valid": true, "gold": [{"text": "§ 105 VwGO", "type": "NRM"}, {"text": "§ 160 Abs. 4 ZPO", "type": "NRM"}, {"text": "BVerwG , Beschluss vom 24. September 2013 - 2 B 42.13 - Buchholz 232.1 § 48 BLV Nr. 2 Rn. 6", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 426, "valid": true, "gold": [{"text": "M.", "type": "LOC"}, {"text": "O.", "type": "LOC"}], "pred": [{"text": "M. bei O.", "type": "LOC"}], "raw": "[\n    {\n        \"text\": \"M. bei O.\",\n        \"type\": \"LOC\"\n    }\n]"}
+{"i": 427, "valid": true, "gold": [{"text": "§ 21 Abs. 1 , § 22 MTArb-O", "type": "REG"}, {"text": "§ 1 Tarifvertrag über das Lohngruppenverzeichnis des Bundes zum MTArb", "type": "REG"}, {"text": "TVLohngrV", "type": "REG"}, {"text": "TVLohngrV", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 428, "valid": true, "gold": [{"text": "Bundesministerium für Verbraucherschutz , Ernährung und Landwirtschaft", "type": "ORG"}, {"text": "Absätze 5 und 6 von Art. 49 VO ( EG ) Nr. 2419/2001", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 429, "valid": true, "gold": [{"text": "Bundesverfassungsgerichts", "type": "ORG"}, {"text": "Beschluss vom 24. Juni 2014 - 1 BvR 2926/13 - BVerfGE 136 , 382 LS 1 und Rn. 21 ff.", "type": "RS"}, {"text": "Art. 6 Abs. 1 GG", "type": "NRM"}], "pred": [{"text": "Bundesverfassungsgericht", "type": "ORG"}, {"text": "BVerfGE", "type": "REG"}, {"text": "GG", "type": "RS"}], "raw": "[\n    {\n        \"text\": \"Bundesverfassungsgericht\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"BVerfGE\",\n        \"type\": \"REG\"\n    },\n    {\n        \"text\": \"GG\",\n        \"type\": \"RS\"\n    }\n]"}
+{"i": 430, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 431, "valid": true, "gold": [{"text": "Bundesverwaltungsgericht", "type": "ORG"}, {"text": "BVerwG , Urteil vom 6. November 2012 - 9 A 17.11 - BVerwGE 145 , 40 = juris Rn. 46 f.", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 432, "valid": true, "gold": [{"text": "BAG 21. Februar 2017 - 1 ABR 62/12 - Rn. 59 , BAGE 158 , 121", "type": "RS"}, {"text": "§ 9 Abs. 1 Satz 3 DVO.EKD aF", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 433, "valid": true, "gold": [{"text": "§ 66 Abs. 1 Satz 1 MarkenG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 434, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 435, "valid": true, "gold": [{"text": "S.", "type": "PER"}, {"text": "Amtsgericht - Schöffengericht - Aachen", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 436, "valid": true, "gold": [{"text": "Ekliniken M-R GmbH & Co KG", "type": "ORG"}], "pred": [{"text": "Ekliniken M-R GmbH & Co KG", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Ekliniken M-R GmbH & Co KG\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 437, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 438, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 439, "valid": true, "gold": [{"text": "EuGH , Urteil vom 19. Dezember 2012 - C- 68/11 [ ECLI : EU :C : 2012 : 815 ] , Kommission / Italien - Rn. 64", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 440, "valid": true, "gold": [{"text": "§ 41 Abs. 3 Satz 1 FGr 6-TV", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 441, "valid": true, "gold": [{"text": "Beschluss in BFHE 198 , 1 , BStBl II 2002 , 306", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 442, "valid": true, "gold": [{"text": "Deutsche Patent- und Markenamt", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 443, "valid": true, "gold": [{"text": "P.", "type": "LOC"}], "pred": [{"text": "P.", "type": "LOC"}, {"text": "Rechtsanwaltskammer", "type": "ORG"}], "raw": "[{\"text\": \"P.\", \"type\": \"LOC\"}, {\"text\": \"Rechtsanwaltskammer\", \"type\": \"ORG\"}]"}
+{"i": 444, "valid": true, "gold": [{"text": "§ 1 Nr. 1 DesignG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 445, "valid": true, "gold": [{"text": "§ 154 Abs. 2 VwGO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 446, "valid": true, "gold": [{"text": "BVerwG , Beschluss vom 25. April 2007 - 1 WB 31.06 - BVerwGE 128 , 329 Rn. 39", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 447, "valid": true, "gold": [{"text": "Becker", "type": "PER"}], "pred": [{"text": "Becker", "type": "NRM"}], "raw": "[{\"text\": \"Becker\", \"type\": \"NRM\"}]"}
+{"i": 448, "valid": true, "gold": [{"text": "Tiemann", "type": "PER"}], "pred": [{"text": "Tiemann", "type": "NRM"}], "raw": "[{\"text\": \"Tiemann\", \"type\": \"NRM\"}]"}
+{"i": 449, "valid": true, "gold": [{"text": "... amt", "type": "ORG"}, {"text": "B", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 450, "valid": true, "gold": [{"text": "K.", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 451, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 452, "valid": true, "gold": [{"text": "§ 558b BGB", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 453, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 454, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 455, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 456, "valid": true, "gold": [], "pred": [{"text": "Senat", "type": "ORG"}, {"text": "Beschluss vom 1. August 2017", "type": "RS"}], "raw": "[{\"text\": \"Senat\", \"type\": \"ORG\"}, {\"text\": \"Beschluss vom 1. August 2017\", \"type\": \"RS\"}]"}
+{"i": 457, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 458, "valid": true, "gold": [{"text": "§ 44 Abs. 1 Nr. 1 BNatSchG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 459, "valid": true, "gold": [{"text": "Dreizehnte Gesetz zur Änderung des Atomgesetzes", "type": "NRM"}, {"text": "Artikel 14 Absatz 1 Grundgesetz", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 460, "valid": true, "gold": [{"text": "Landgerichts Memmingen", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 461, "valid": true, "gold": [{"text": "Art. 43 Abs. 2 lit. a Konventionsentwurf der Völkerrechtskommission der Vereinten Nationen zum Thema \" Responsibility of States for Internationally Wrongful Acts \" , Annex zur Resolution der Generalversammlung der Vereinten Nationen A / RES / 56/83", "type": "LIT"}, {"text": "Art. 48 Abs. 2 lit. a des Konventionsentwurfs", "type": "LIT"}], "pred": [], "raw": "[]"}
+{"i": 462, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 463, "valid": true, "gold": [{"text": "Landgericht K.", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 464, "valid": true, "gold": [{"text": "Art. 14 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 465, "valid": true, "gold": [{"text": "vom 4. April 2005 - AnwZ ( B ) 21/04 , juris Rn. 9", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 466, "valid": true, "gold": [{"text": "Urteil des Landesarbeitsgerichts Hamburg vom 7. Dezember 2016 - 6 Sa 59/16 -", "type": "RS"}], "pred": [{"text": "LandesarbeitsgerichtsHamburg", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"LandesarbeitsgerichtsHamburg\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 467, "valid": true, "gold": [{"text": "§ 3 Abs. 1 StrRS", "type": "REG"}], "pred": [], "raw": "[]"}
+{"i": 468, "valid": true, "gold": [{"text": "BVerfGE 140 , 317", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 469, "valid": true, "gold": [{"text": "§ 20 Abs. 1 Nr. 10 Buchst. b Satz 2 EStG", "type": "NRM"}, {"text": "Verfahren VIII R 42/15 und VIII R 15/16", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 470, "valid": true, "gold": [{"text": "Brandenburg", "type": "LOC"}, {"text": "Bundesverwaltungsgericht", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 471, "valid": true, "gold": [{"text": "Fischermeier", "type": "PER"}], "pred": [{"text": "Fischermeier", "type": "NRM"}], "raw": "[{\"text\": \"Fischermeier\", \"type\": \"NRM\"}]"}
+{"i": 472, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 473, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 474, "valid": true, "gold": [{"text": "BSG SozR 1500 § 160a Nr 7 S 10", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 475, "valid": true, "gold": [{"text": "Art. 5 Abs. 1 Satz 2 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 476, "valid": true, "gold": [{"text": "A. A.", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 477, "valid": true, "gold": [{"text": "§ 8 Abs. 2 Nr. 2 MarkenG", "type": "NRM"}, {"text": "Deutsche Patent- und Markenamt", "type": "ORG"}], "pred": [], "raw": "[]"}
+{"i": 478, "valid": true, "gold": [{"text": "S", "type": "PER"}], "pred": [{"text": "Klägerin", "type": "NRM"}, {"text": "S .", "type": "RS"}], "raw": "[{\"text\": \"Klägerin\", \"type\": \"NRM\"}, {\"text\": \"S .\", \"type\": \"RS\"}]"}
+{"i": 479, "valid": true, "gold": [{"text": "L.", "type": "LOC"}, {"text": "C.", "type": "LOC"}], "pred": [], "raw": "[]"}
+{"i": 480, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 481, "valid": true, "gold": [{"text": "Art 3 Abs 1 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 482, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 483, "valid": true, "gold": [{"text": "U. Sch.", "type": "PER"}], "pred": [], "raw": "[]"}
+{"i": 484, "valid": true, "gold": [{"text": "Bundesamts für das Personalmanagement der Bundeswehr", "type": "ORG"}, {"text": "Bundesamt für das Personalmanagement", "type": "ORG"}, {"text": "...", "type": "PER"}, {"text": "Bundeswehrkrankenhaus Z", "type": "ORG"}], "pred": [{"text": "Bundesamt für das Personalmanagement", "type": "ORG"}, {"text": "Bundeswehr", "type": "ORG"}, {"text": "Bundeswehrkrankenhaus Z", "type": "ORG"}], "raw": "[\n    {\n        \"text\": \"Bundesamt für das Personalmanagement\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Bundeswehr\",\n        \"type\": \"ORG\"\n    },\n    {\n        \"text\": \"Bundeswehrkrankenhaus Z\",\n        \"type\": \"ORG\"\n    }\n]"}
+{"i": 485, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 486, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 487, "valid": true, "gold": [{"text": "Bundesverfassungsgerichts", "type": "ORG"}, {"text": "BVerfGE 35 , 246 < 253 f. > ; 73 , 330 < 337 > ; 142 , 18 < 22 Rn. 15 >", "type": "RS"}, {"text": "Bundesverfassungsgericht", "type": "ORG"}, {"text": "BVerfG , Beschluss der 1. Kammer des Zweiten Senats vom 1. Oktober 1986 - 2 BvR 508/86 - , NJW 1987 , S. 429", "type": "RS"}, {"text": "BVerfGK 19 , 110 < 117 f. >", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 488, "valid": true, "gold": [{"text": "§ 173 Abs. 1 Nr. 1 AO", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 489, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 490, "valid": true, "gold": [{"text": "Art 6 Abs 1 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 491, "valid": true, "gold": [{"text": "§ 132e SGB V", "type": "NRM"}, {"text": "§ 89 SGB V", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 492, "valid": true, "gold": [], "pred": [], "raw": "[]"}
+{"i": 493, "valid": true, "gold": [{"text": "§§ 195 , 121 Abs. 2 BGB", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 494, "valid": true, "gold": [{"text": "P. AG", "type": "ORG"}, {"text": "H. AG", "type": "ORG"}], "pred": [{"text": "P. AG", "type": "ORG"}, {"text": "H. AG", "type": "ORG"}], "raw": "[{\"text\": \"P. AG\", \"type\": \"ORG\"}, {\"text\": \"H. AG\", \"type\": \"ORG\"}]"}
+{"i": 495, "valid": true, "gold": [{"text": "§ 4 Abs. 3 EStG", "type": "NRM"}, {"text": "§ 4 Abs. 3 Satz 4 EStG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 496, "valid": true, "gold": [{"text": "Art. 20 Abs. 3 GG", "type": "NRM"}], "pred": [], "raw": "[]"}
+{"i": 497, "valid": true, "gold": [{"text": "Aktenzeichen VI R 71/13", "type": "RS"}], "pred": [{"text": "FA", "type": "REG"}], "raw": "[\n    {\n        \"text\": \"FA\",\n        \"type\": \"REG\"\n    }\n]"}
+{"i": 498, "valid": true, "gold": [{"text": "Rechtsprechung des 1. Senats des BSG , BSGE 81 , 245 , 248 = SozR 3 - 2500 § 28 Nr 3 S 10", "type": "RS"}, {"text": "SGB V", "type": "NRM"}, {"text": "§ 27 SGB V", "type": "NRM"}, {"text": "§ 1 S 2 , § 2 Abs 1 S 1 Halbs 2 SGB V", "type": "NRM"}, {"text": "BSGE 105 , 170 = SozR 4 - 2500 § 36 Nr 2", "type": "RS"}], "pred": [], "raw": "[]"}
+{"i": 499, "valid": true, "gold": [], "pred": [], "raw": "[]"}

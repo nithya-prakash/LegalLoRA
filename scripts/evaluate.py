@@ -7,10 +7,14 @@ Usage:
     python scripts/evaluate.py --model mlx-community/Qwen2.5-3B-Instruct-4bit --out results/base.json
     python scripts/evaluate.py --model ... --adapter adapters --out results/tuned.json
     python scripts/evaluate.py --server http://127.0.0.1:8080 --out results/gguf_q4km.json
+    python scripts/evaluate.py --model ... --out results/base.json --predictions results/predictions/base.jsonl
 
 With --server the model runs in llama.cpp (`llama-server --jinja`, any OpenAI-compatible
 chat server): the same messages are sent with greedy decoding, and the server applies the
 model's chat template. Scoring is identical.
+
+--predictions writes one JSON line per test sentence (gold entities, predicted
+entities, raw output), which scripts/stats.py uses for confidence intervals.
 """
 
 import argparse
@@ -42,6 +46,8 @@ def main():
                     help="prepend K training examples as chat turns (prompted baseline)")
     ap.add_argument("--dedup", action="store_true",
                     help="drop test sentences that also appear in the training set")
+    ap.add_argument("--predictions", default=None,
+                    help="also write one JSON line per test sentence to this path")
     args = ap.parse_args()
 
     if bool(args.model) == bool(args.server):
@@ -87,7 +93,7 @@ def main():
 
     valid = 0
     tp, fp, fn = Counter(), Counter(), Counter()
-    latencies, failures = [], []
+    latencies, failures, per_sentence = [], [], []
     for i, row in enumerate(rows):
         msgs = messages(row["sentence"])
         msgs = msgs[:1] + shots + msgs[1:]
@@ -102,6 +108,8 @@ def main():
         else:
             valid += 1
             pred_c = Counter(entity_key(e) for e in pred)
+        per_sentence.append({"i": i, "valid": pred is not None, "gold": row["entities"],
+                             "pred": pred or [], "raw": raw[:1000]})
         for key in gold | pred_c:
             hit = min(gold[key], pred_c[key])
             tp[key[1]] += hit
@@ -124,6 +132,12 @@ def main():
     out = ROOT / args.out
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(result, indent=2, ensure_ascii=False), encoding="utf-8")
+    if args.predictions:
+        pred_path = ROOT / args.predictions
+        pred_path.parent.mkdir(parents=True, exist_ok=True)
+        with pred_path.open("w", encoding="utf-8") as f:
+            for rec in per_sentence:
+                f.write(json.dumps(rec, ensure_ascii=False) + "\n")
     print(json.dumps({k: result[k] for k in ("json_valid_rate", "micro", "mean_latency_s")}, indent=2))
 
 
