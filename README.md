@@ -186,6 +186,8 @@ llama-server -m work/legal-ner-Q4_K_M.gguf --jinja -c 4096 -np 1 -ngl 99 --host 
 .venv/bin/python scripts/evaluate.py --server http://127.0.0.1:8081 --out results/gguf_q4km.json
 ```
 
+**Tests.** `pip install pytest && python -m pytest tests` runs 19 tests of the scoring code (BIO spans, JSON parsing, F1, the bootstrap helpers) in CI on every push. They also recompute F1, precision and recall from each saved prediction file in `results/predictions/` and check that they match the reported numbers. No model or GPU is needed.
+
 ## Limitations
 
 - **Resumed, not continuous, training.** The first run was stopped at step 250 of a planned 750. The remaining 500 steps were run later as a second run that loads the step-250 adapter, with a different data-shuffle seed (14) and a freshly initialised optimizer (Adam state was not saved). So some training sentences were seen twice and some not at all; this is not a clean single epoch. Final validation loss was 0.044, but it was 0.031 at step 375 of the second run, so the last checkpoint is not necessarily the best one. The training logs are not committed.
